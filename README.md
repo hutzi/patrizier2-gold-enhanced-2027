@@ -218,7 +218,10 @@ Städte und Hanse
   und Euer Bargeld reicht. Es bleibt angekreuzt, bis Ihr es leert, auch nach dem Laden (`[auctions] AutoBidOn`).
 - **Messages** - `p3mod\letters.log` listet jeden Brief, den Ihr bekommt, mit seiner Art als Zahl;
   `[messages] Hide=` nimmt die Arten, die Euch nicht mehr zugestellt werden sollen (z. B. 77 = "Kapitän gewinnt
-  an Erfahrung").
+  an Erfahrung"). Im Spiel hat ein Zettel unter einem Brief im Briefbuch das Kästchen "Briefe dieser Art nicht
+  mehr zustellen" und die Liste der abgeschalteten Arten, um sie wieder einzuschalten; das Bildfenster eines
+  Ereignisses (z. B. "Kogge fertiggestellt") hat ein Kästchen "Diese Meldung nicht mehr zeigen" (`[messages] Box`,
+  `HidePopups`). Briefe und Fenster, die eine Antwort verlangen, haben kein Kästchen.
 - **JoinRichtfest** - die Richtfest-Briefe eines Spieltags werden zu einem Brief ("12 Fachwerkhäuser und
   3 Kaufmannshäuser wurden heute in Lübeck fertiggestellt.").
 - **JoinLaunches** (aus) - ebenso die Stapellauf-Briefe eines Tages ("3 Koggen und 1 Holk sind heute in Lübeck
@@ -303,6 +306,9 @@ Karacken bleiben als sehr große Holks, gegründete Städte bleiben.
 - Neu: **SpouseStanding** - verheiratet mehr Ansehen und Gewicht bei der Bürgermeisterwahl (ab Werk aus).
 - Neu: **SiegeWarning** - ein Brief, bevor der Landesfürst eine Stadt mit Eurem Kontor belagert (ab Werk aus).
 - Neu: **CreditHint** - der Brief zum Warenkredit nennt die voraussichtliche Rückzahlung.
+- Neu: ein Kästchen im Briefbuch schaltet eine Briefart ab ("Briefe dieser Art nicht mehr zustellen"), eine Liste
+  auf demselben Zettel schaltet sie wieder ein; die Bildfenster von Ereignissen bekommen ein Kästchen "Diese
+  Meldung nicht mehr zeigen" (`[messages] Box`, `HidePopups`).
 - Neu: `[money] MaxCash` - das Bargeld darf bis 2.000.000.000 wachsen (Spiel: 999.999.999).
 - Neu: in den Optionen zeigt die Zeile "Auflösung im Spiel" die Größe aus `[display]` (z. B. 2560 x 1080), ihre
   Knöpfe sind ausgegraut - die Mod macht aus beiden Spielgrößen ohnehin diese eine.
