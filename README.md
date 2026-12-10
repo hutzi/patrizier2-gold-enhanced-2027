@@ -204,6 +204,8 @@ Städte und Hanse
   Woche.
 - **ThousandsSep** - die Bilanz und der Wochenbrief der Kosten zeigen ihre Zahlen mit Tausenderpunkten
   (2.011.756.416).
+- **WASD** - W, A, S und D bewegen die Ansicht der Stadt und der Seekarte wie die Pfeiltasten (ab Werk aus). Die
+  Buchstaben kommen weiter in Textfeldern an; tippt Ihr sie dort, kann sich die Ansicht dahinter bewegen.
 - **TownLimit** - der Auftrag "Niederlassung gründen" des Eldermanns wird bis zu 40 Städten angeboten
   (Original 26).
 - **TownWareFix** - eine neue Stadt bekommt die Betriebe für die Waren, die der Hanse fehlen (das Original
@@ -298,6 +300,7 @@ Karacken bleiben als sehr große Holks, gegründete Städte bleiben.
 **2026.12.13**
 - Neu: **ThousandsSep** - Tausenderpunkte in der Bilanz und im Wochenbrief der Kosten (2.011.756.416).
 - Neu: **WeekSummary** - der Wochenbrief der Kosten endet mit einer Zeile der Ausgaben, der Einnahmen und des Saldos.
+- Neu: **WASD** - W, A, S und D bewegen die Ansicht der Stadt und der Seekarte wie die Pfeiltasten (ab Werk aus).
 - Neu: die Belagerungswarnung und die Forschungsbriefe der Mod bekommen je ein Kästchen "Briefe dieser Art nicht
   mehr zustellen".
 - Fehlerkorrektur (**FixMoneyOverflow**): die Bilanz zeigte Beträge über 2.147.483.647 als negative Zahlen; die
