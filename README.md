@@ -10,7 +10,7 @@ ins Jahr 2026: moderne Bildschirmgrößen, ein echter Fenstermodus, Forschung in
 Schiffstyp, bessere Handelsrouten und viele Fehlerkorrekturen. **Jede einzelne Änderung lässt sich abschalten** -
 in einer einzigen Einstellungsdatei.
 
-Version **2026.12.11**
+Version **2026.12.12**
 
 - Läuft mit **Patrizier II Gold** mit Add-On 1.1 (`Patrizier 2.exe` vom 06.01.2003).
 - Die Mod ändert das laufende Spiel im Speicher. Die exe des Spiels, seine Archive und Eure Spielstände werden
