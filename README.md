@@ -182,6 +182,11 @@ Städte und Hanse
   Bettler an (`[church] FeedDays`, `FeedFactor`; das Spiel selbst gibt nur am nächsten Tag einmal einen Schub).
   Die Seite "Armenspeisung" der Kirche zeigt, wie lange es noch wirkt. Mit Forschung bleibt die Wirkung über
   Speichern und Laden erhalten.
+- **BuyFreeHint** - bei einer Belagerung zeigt die Seite "Freikaufen" unter der Rede des Anführers, wie gut die
+  Aussicht des eingegebenen Gebots ist: keine, gering, mittel, gut oder sicher. Den genauen Preis verrät sie nicht;
+  das Spiel verlangt zwischen dem 10- und 15-fachen der Einwohnerzahl (höchstens 10 000 Einwohner gezählt).
+- **SpouseSteward** (aus) - nach der Heirat führt der Ehepartner das Kontor in der Heimatstadt: der Verwalter
+  dort kostet keinen Lohn.
 - **TownLimit** - der Auftrag "Niederlassung gründen" des Eldermanns wird bis zu 40 Städten angeboten
   (Original 26).
 - **TownWareFix** - eine neue Stadt bekommt die Betriebe für die Waren, die der Hanse fehlen (das Original
@@ -270,6 +275,8 @@ Karacken bleiben als sehr große Holks, gegründete Städte bleiben.
 - Neu: **AutoSaves** - die letzten drei Autospeicherungen bleiben erhalten (AUTO, AUTO 2, AUTO 3).
 - Neu: `[display] Width=auto` / `Height=auto` (jetzt Standard) - die Auflösung des Monitors wird erkannt.
 - Neu: **FeedThePoor** - eine große Armenspeisung wirkt wochenlang, die Kirche zeigt es an (ab Werk aus).
+- Neu: **BuyFreeHint** - die Freikauf-Seite einer Belagerung zeigt die Aussicht des Gebots.
+- Neu: **SpouseSteward** - der Ehepartner führt das Kontor der Heimatstadt, der Verwalter kostet nichts (ab Werk aus).
 - Fehler des Originalspiels behoben: Waffenplätze im Seegefecht (**FixArtillery**), Bettler nach einer
   Belagerung (**FixSiegeBeggars**), ungepackte Routendateien (**FixRouteFiles**), Absturz der Briefliste nach
   dem Patrouillen-Auftrag (**FixPatrolLetter**), Bestechungen im Badehaus (**FixBathHouse**),
