@@ -306,6 +306,9 @@ Karacken bleiben als sehr große Holks, gegründete Städte bleiben.
 - Neu: `[money] MaxCash` - das Bargeld darf bis 2.000.000.000 wachsen (Spiel: 999.999.999).
 - Fehlerkorrektur: mit **SameDayAuctions** zeigte der Versteigerungssaal bei Euren eigenen Versteigerungen
   "Die Versteigerung ist beendet", statt die laufende Versteigerung zu zeigen.
+- Fehlerkorrektur: im Fenstermodus (`Window=1`) holte ein Klick ins Spielfenster das Spiel nach Alt+Tab nicht
+  zurück (das Spiel hält die Maus fest, Windows aktiviert es dann nicht); jetzt kommt es mit dem Klick nach vorn,
+  und die Maus ist wieder gefangen.
 - Fehler des Originalspiels behoben: Waffenplätze im Seegefecht (**FixArtillery**), Bettler nach einer
   Belagerung (**FixSiegeBeggars**), ungepackte Routendateien (**FixRouteFiles**), Absturz der Briefliste nach
   dem Patrouillen-Auftrag (**FixPatrolLetter**), Bestechungen im Badehaus (**FixBathHouse**),
