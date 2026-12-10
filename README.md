@@ -64,10 +64,15 @@ nächsten Spielstart. Weiter unten stehen die Feineinstellungen (Zahlen, Grenzen
 
 ### Bildschirmgröße (Auflösung)
 
-`[display] Width` und `Height` (Standard 1920 x 1080) ersetzen die beiden großen Bildschirmmodi des Spiels,
+`[display] Width` und `Height` (Standard `auto`) ersetzen die beiden großen Bildschirmmodi des Spiels,
 1024x768 und 1280x1024: wählt einen davon in den Optionen des Spiels. Die Mod erzeugt die Bildschirmdateien
 für diese Größe selbst - obere Leiste, Seitenleiste und Gesamtkarte passen zur neuen Größe. `Width=0` /
 `Height=0` behält die Größen des Spiels.
+
+`auto` nimmt die Größe, auf die Euer Monitor gestellt ist (bei jedem Start gelesen). Ist der Monitor breiter
+als 4636 (z. B. 5120x1440), nimmt die Mod die größte passende Größe aus `SupportedResolutions` in
+`DDrawCompat.ini`. Auf einem 4K-Monitor werden Briefe und Fenster mit `auto` klein - dann lieber eine feste
+kleinere Größe eintragen (z. B. `Width=1920`, `Height=1080`), die auf den Bildschirm hochskaliert wird.
 
 Die Obergrenze setzt die Engine: die Stadtkarte ist 4352 Pixel breit, und die Stadtansicht (`Width` minus die
 284 Pixel der Seitenleiste) darf nicht breiter sein, sonst stürzt das Spiel in der Stadtansicht ab. Die größte
@@ -173,6 +178,10 @@ Handelsrouten
   gefahren ist (eine Runde zählt nur, wenn es dabei eine andere Stadt angelaufen hat).
 
 Städte und Hanse
+- **FeedThePoor** (aus) - eine äußerst großzügige Armenspeisung in der Kirche lockt 30 Tage lang 50 % mehr
+  Bettler an (`[church] FeedDays`, `FeedFactor`; das Spiel selbst gibt nur am nächsten Tag einmal einen Schub).
+  Die Seite "Armenspeisung" der Kirche zeigt, wie lange es noch wirkt. Mit Forschung bleibt die Wirkung über
+  Speichern und Laden erhalten.
 - **TownLimit** - der Auftrag "Niederlassung gründen" des Eldermanns wird bis zu 40 Städten angeboten
   (Original 26).
 - **TownWareFix** - eine neue Stadt bekommt die Betriebe für die Waren, die der Hanse fehlen (das Original
@@ -212,6 +221,11 @@ Fehler des Originalspiels
 - **FixPatrolLetter** - ein Brief des Patrouillen-Auftrags trägt eine unsinnige Stadt; sobald er in der
   Briefliste stand, stürzte das Spiel bei jedem Öffnen der Liste ab, auch nach dem Laden. Jetzt fehlt dort nur
   der Stadtname.
+- **FixBathHouse** - im Badehaus zählt eine misslungene Bestechung nicht mehr für einen anderen Kaufmann, ein
+  verärgerter Ratsherr schweigt nicht mehr in allen Städten (beim nächsten Besuch ist der Ärger vergessen), und
+  höchstens 2 Ratsherren einer Stadt lassen sich bestechen - diese Grenze war gedacht, griff aber nie.
+- **FixMarketHall** - die Wochenproduktion der Markthalle zeigt bei der Stadt die Produktion einer Woche (das
+  Original zeigte unter "Woche" die eines Tages, also ein Siebtel).
 
 ## Forschung
 
@@ -254,9 +268,12 @@ Karacken bleiben als sehr große Holks, gegründete Städte bleiben.
 - Neu: **AutoNames** - neue Schiffe werden ohne Namensfenster getauft (ab Werk aus).
 - Neu: **JoinLaunches** - die Stapellauf-Briefe eines Tages werden zu einem Brief (ab Werk aus).
 - Neu: **AutoSaves** - die letzten drei Autospeicherungen bleiben erhalten (AUTO, AUTO 2, AUTO 3).
+- Neu: `[display] Width=auto` / `Height=auto` (jetzt Standard) - die Auflösung des Monitors wird erkannt.
+- Neu: **FeedThePoor** - eine große Armenspeisung wirkt wochenlang, die Kirche zeigt es an (ab Werk aus).
 - Fehler des Originalspiels behoben: Waffenplätze im Seegefecht (**FixArtillery**), Bettler nach einer
   Belagerung (**FixSiegeBeggars**), ungepackte Routendateien (**FixRouteFiles**), Absturz der Briefliste nach
-  dem Patrouillen-Auftrag (**FixPatrolLetter**).
+  dem Patrouillen-Auftrag (**FixPatrolLetter**), Bestechungen im Badehaus (**FixBathHouse**),
+  Wochenproduktion der Markthalle (**FixMarketHall**).
 - Kann das Spiel nicht in seinen Ordner schreiben, schreibt die Mod Protokoll, Forschungsstände und
   Bildschirmdateien nach `%LOCALAPPDATA%\p3mod\`; eine unbekannte Fassung des Spiels wird im Protokoll genannt,
   statt dass die Mod stumm bleibt.
