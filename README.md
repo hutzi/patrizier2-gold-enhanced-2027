@@ -304,6 +304,8 @@ Karacken bleiben als sehr große Holks, gegründete Städte bleiben.
 - Neu: **SiegeWarning** - ein Brief, bevor der Landesfürst eine Stadt mit Eurem Kontor belagert (ab Werk aus).
 - Neu: **CreditHint** - der Brief zum Warenkredit nennt die voraussichtliche Rückzahlung.
 - Neu: `[money] MaxCash` - das Bargeld darf bis 2.000.000.000 wachsen (Spiel: 999.999.999).
+- Neu: in den Optionen zeigt die Zeile "Auflösung im Spiel" die Größe aus `[display]` (z. B. 2560 x 1080), ihre
+  Knöpfe sind ausgegraut - die Mod macht aus beiden Spielgrößen ohnehin diese eine.
 - Fehlerkorrektur: mit **SameDayAuctions** zeigte der Versteigerungssaal bei Euren eigenen Versteigerungen
   "Die Versteigerung ist beendet", statt die laufende Versteigerung zu zeigen.
 - Fehlerkorrektur: im Fenstermodus (`Window=1`) holte ein Klick ins Spielfenster das Spiel nach Alt+Tab nicht
