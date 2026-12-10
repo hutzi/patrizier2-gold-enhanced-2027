@@ -187,6 +187,17 @@ Städte und Hanse
   das Spiel verlangt zwischen dem 10- und 15-fachen der Einwohnerzahl (höchstens 10 000 Einwohner gezählt).
 - **SpouseSteward** (aus) - nach der Heirat führt der Ehepartner das Kontor in der Heimatstadt: der Verwalter
   dort kostet keinen Lohn.
+- **SpouseFeeding** (aus) - verheiratet hat die Seite "Armenspeisung" der Kirche Eurer Heimatstadt ein Kästchen
+  "Ehepartner spendet alle 30 Tage dasselbe". Angekreuzt wiederholt Euer Ehepartner Eure letzte Speisung dort alle
+  `[church] FeedDays` Tage, mit den Waren aus Eurem Kontor und Euren Schiffen in der Stadt. Kästchen und Speisung
+  bleiben auch nach dem Laden erhalten.
+- **SpouseStanding** (aus) - verheiratet gewinnt Ihr in der Heimatstadt jeden Tag etwas Ansehen, und bei der
+  Bürgermeisterwahl dort zählt Ihr ein Zehntel mehr.
+- **SiegeWarning** (aus) - fällt die Laune des Landesfürsten gegen eine Stadt mit Eurem Kontor in die letzte Stufe
+  (danach kommt die Belagerung), schreibt Euch Euer Verwalter einen Brief, mit ungefähren Tagen bis dahin. Ein
+  Brief je Absturz; nach dem Laden höchstens noch einmal.
+- **CreditHint** - der Brief, mit dem Ihr eine Anfrage des Landesfürsten annehmt (Warenkredit), nennt die
+  voraussichtliche Rückzahlung. Das Spiel zahlt erst am Fälligkeitstag und sagt vorher nichts.
 - **TownLimit** - der Auftrag "Niederlassung gründen" des Eldermanns wird bis zu 40 Städten angeboten
   (Original 26).
 - **TownWareFix** - eine neue Stadt bekommt die Betriebe für die Waren, die der Hanse fehlen (das Original
@@ -200,6 +211,9 @@ Städte und Hanse
   Ihr Euch verdient, bleiben.
 - **SameDayAuctions** - ein Schiff oder Gebäude, das Ihr in der Gilde versteigern lasst, kommt noch am selben
   Tag unter den Hammer, `[auctions] StartHours` Spielstunden später (das Spiel wartet 14 bis 20 Tage).
+- **AutoBid** (aus) - der Versteigerungssaal der Gilde hat ein Kästchen "Automatisch mitbieten". Angekreuzt bietet
+  die Mod in jeder Versteigerung einer Gilde, der Ihr angehört, den nächsten Schritt, sobald ein anderer vorn liegt
+  und Euer Bargeld reicht. Es bleibt angekreuzt, bis Ihr es leert, auch nach dem Laden (`[auctions] AutoBidOn`).
 - **Messages** - `p3mod\letters.log` listet jeden Brief, den Ihr bekommt, mit seiner Art als Zahl;
   `[messages] Hide=` nimmt die Arten, die Euch nicht mehr zugestellt werden sollen (z. B. 77 = "Kapitän gewinnt
   an Erfahrung").
@@ -231,6 +245,10 @@ Fehler des Originalspiels
   höchstens 2 Ratsherren einer Stadt lassen sich bestechen - diese Grenze war gedacht, griff aber nie.
 - **FixMarketHall** - die Wochenproduktion der Markthalle zeigt bei der Stadt die Produktion einer Woche (das
   Original zeigte unter "Woche" die eines Tages, also ein Siebtel).
+
+- **FixMoneyOverflow** - ein Firmenwert über 2.147.483.647 Gold wird nicht mehr negativ, und ein Einbruch bei
+  einem sehr reichen Kaufmann stiehlt keine negative Summe mehr. Das Bargeld darf bis `[money] MaxCash` wachsen
+  (ab Werk 2.000.000.000, das Spiel hielt bei 999.999.999 an; mehr als 2.147.483.647 geht nicht).
 
 ## Forschung
 
@@ -277,10 +295,19 @@ Karacken bleiben als sehr große Holks, gegründete Städte bleiben.
 - Neu: **FeedThePoor** - eine große Armenspeisung wirkt wochenlang, die Kirche zeigt es an (ab Werk aus).
 - Neu: **BuyFreeHint** - die Freikauf-Seite einer Belagerung zeigt die Aussicht des Gebots.
 - Neu: **SpouseSteward** - der Ehepartner führt das Kontor der Heimatstadt, der Verwalter kostet nichts (ab Werk aus).
+- Neu: **AutoBid** - ein Kästchen im Versteigerungssaal bietet für Euch mit (ab Werk aus).
+- Neu: **SpouseFeeding** - der Ehepartner wiederholt Eure Armenspeisung alle 30 Tage (ab Werk aus).
+- Neu: **SpouseStanding** - verheiratet mehr Ansehen und Gewicht bei der Bürgermeisterwahl (ab Werk aus).
+- Neu: **SiegeWarning** - ein Brief, bevor der Landesfürst eine Stadt mit Eurem Kontor belagert (ab Werk aus).
+- Neu: **CreditHint** - der Brief zum Warenkredit nennt die voraussichtliche Rückzahlung.
+- Neu: `[money] MaxCash` - das Bargeld darf bis 2.000.000.000 wachsen (Spiel: 999.999.999).
+- Fehlerkorrektur: mit **SameDayAuctions** zeigte der Versteigerungssaal bei Euren eigenen Versteigerungen
+  "Die Versteigerung ist beendet", statt die laufende Versteigerung zu zeigen.
 - Fehler des Originalspiels behoben: Waffenplätze im Seegefecht (**FixArtillery**), Bettler nach einer
   Belagerung (**FixSiegeBeggars**), ungepackte Routendateien (**FixRouteFiles**), Absturz der Briefliste nach
   dem Patrouillen-Auftrag (**FixPatrolLetter**), Bestechungen im Badehaus (**FixBathHouse**),
-  Wochenproduktion der Markthalle (**FixMarketHall**).
+  Wochenproduktion der Markthalle (**FixMarketHall**), ein negativer Firmenwert und negative Diebstähle bei
+  sehr großem Vermögen (**FixMoneyOverflow**).
 - Kann das Spiel nicht in seinen Ordner schreiben, schreibt die Mod Protokoll, Forschungsstände und
   Bildschirmdateien nach `%LOCALAPPDATA%\p3mod\`; eine unbekannte Fassung des Spiels wird im Protokoll genannt,
   statt dass die Mod stumm bleibt.
