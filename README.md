@@ -10,7 +10,7 @@ ins Jahr 2026: moderne Bildschirmgrößen, ein echter Fenstermodus, Forschung in
 Schiffstyp, bessere Handelsrouten und viele Fehlerkorrekturen. **Jede einzelne Änderung lässt sich abschalten** -
 in einer einzigen Einstellungsdatei.
 
-Version **2026.12.12**
+Version **2026.12.13**
 
 - Läuft mit **Patrizier II Gold** mit Add-On 1.1 (`Patrizier 2.exe` vom 06.01.2003).
 - Die Mod ändert das laufende Spiel im Speicher. Die exe des Spiels, seine Archive und Eure Spielstände werden
@@ -200,6 +200,10 @@ Städte und Hanse
   Brief je Absturz; nach dem Laden höchstens noch einmal.
 - **CreditHint** - der Brief, mit dem Ihr eine Anfrage des Landesfürsten annehmt (Warenkredit), nennt die
   voraussichtliche Rückzahlung. Das Spiel zahlt erst am Fälligkeitstag und sagt vorher nichts.
+- **WeekSummary** - der Wochenbrief der Kosten endet mit einer Zeile der Ausgaben, der Einnahmen und des Saldos der
+  Woche.
+- **ThousandsSep** - die Bilanz und der Wochenbrief der Kosten zeigen ihre Zahlen mit Tausenderpunkten
+  (2.011.756.416).
 - **TownLimit** - der Auftrag "Niederlassung gründen" des Eldermanns wird bis zu 40 Städten angeboten
   (Original 26).
 - **TownWareFix** - eine neue Stadt bekommt die Betriebe für die Waren, die der Hanse fehlen (das Original
@@ -253,7 +257,8 @@ Fehler des Originalspiels
 
 - **FixMoneyOverflow** - ein Firmenwert über 2.147.483.647 Gold wird nicht mehr negativ, und ein Einbruch bei
   einem sehr reichen Kaufmann stiehlt keine negative Summe mehr. Das Bargeld darf bis `[money] MaxCash` wachsen
-  (ab Werk 2.000.000.000, das Spiel hielt bei 999.999.999 an; mehr als 2.147.483.647 geht nicht).
+  (ab Werk 2.000.000.000, das Spiel hielt bei 999.999.999 an; mehr als 2.147.483.647 geht nicht). Die Bilanz
+  zeigt ihre Beträge über 2.147.483.647 ohne Minus und rechnet ihre Summen und das Gesamt selbst.
 
 ## Forschung
 
@@ -289,6 +294,20 @@ Dateien mit "karacke" im Namen unter `images`, `iso\lcr` und `Videos`. Spielstä
 Karacken bleiben als sehr große Holks, gegründete Städte bleiben.
 
 ## Änderungen
+
+**2026.12.13**
+- Neu: **ThousandsSep** - Tausenderpunkte in der Bilanz und im Wochenbrief der Kosten (2.011.756.416).
+- Neu: **WeekSummary** - der Wochenbrief der Kosten endet mit einer Zeile der Ausgaben, der Einnahmen und des Saldos.
+- Neu: die Belagerungswarnung und die Forschungsbriefe der Mod bekommen je ein Kästchen "Briefe dieser Art nicht
+  mehr zustellen".
+- Fehlerkorrektur (**FixMoneyOverflow**): die Bilanz zeigte Beträge über 2.147.483.647 als negative Zahlen; die
+  Summen und das Gesamt werden jetzt richtig gerechnet, auch über 4 Milliarden.
+- Fehlerkorrektur: eine Bildmeldung einer abgeschalteten Art (`HidePopups`) konnte ein leeres, unsichtbares Fenster
+  hinterlassen, das jeden Klick abfing und das Spiel abstürzen lassen konnte.
+- Fehlerkorrektur: die amtlichen Briefe der Mod (Belagerungswarnung) sind eine längere Rolle mit nur einer Rolle
+  unten; ihre kurzen Überschriften ("Landesfürst", "Forschung") passen in die Liste des Briefbuchs.
+- Fehlerkorrektur: auf der Seekarte steht eine einstellige Zahl im Stadtbanner neben dem Schiff.
+- Fehlerkorrektur: das Forschungsfenster verliert den Mauszeiger nicht mehr an das Spiel.
 
 **2026.12.12**
 - Neu: **TripTime** - die Routenseite zeigt die Dauer einer Rundreise ("Route: 6,5 Tage").
