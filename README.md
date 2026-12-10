@@ -51,7 +51,10 @@ einfach wie das Original. Bei jeder anderen Fassung des Spiels bleibt die Mod v�
 | `p3mod\karacke\lcr_files.lst`, `images\...`, `iso\lcr\...`, `Videos\Karacke.sks` | Sprites, Bilder und Stapellauf-Video der Karacke (nur neue Dateien) |
 
 Die Mod legt `p3mod\p3mod.log`, `p3mod\display\` (Bildschirmdateien für Eure Größe) und `p3mod\research\`
-(Forschungsstand je Spielstand) selbst an.
+(Forschungsstand je Spielstand) selbst an. Darf das Spiel nicht in seinen Ordner schreiben, legt sie diese
+Dateien in `%LOCALAPPDATA%\p3mod\` ab (die erste Zeile im Protokoll sagt es); `p3mod.ini` liest sie immer im
+Spielordner. Fehlt `p3mod.log` ganz, wurde die Mod nicht geladen: Liegen `version.dll` und `ddraw.dll` neben
+`Patrizier 2.exe`?
 
 ## Einstellungen
 
@@ -138,6 +141,11 @@ Schiffe und See
   Besatzungs- und Ausbauwerte, eigene Bilder, Sprites und Stapellauf-Video (für diese Mod aus einem 3D-Modell
   gemacht - keine Original-Grafik wiederverwendet). Werften, die gute Holks bauen, bieten sie an, nie in
   Flussstädten. `[karacke]`.
+- **AutoNames** (aus) - neue Schiffe bekommen den Namen, den das Spiel vorschlägt ("Kogge", "Kogge 2", ...),
+  ohne dass das Namensfenster nach dem Stapellauf das Spiel anhält. Umbenennen geht wie immer.
+- **PirateBands** (aus) - höchstens so viele Piratenbanden, wie `[pirates] Bands` sagt (0 bis 5; das Spiel hat je
+  nach Einstellung 1, 3 oder 5). Überzählige lösen sich in den nächsten Tagen auf. Piraten aus Aufträgen und
+  angeheuerte Piraten gibt es weiter.
 - **Captains** - in jeder Kneipe wartet immer ein Kapitän auf Euch.
 - **SeaMap** - die Seekarte zeigt jedes fremde Schiff in Sichtweite Eurer Schiffe (das Original zeigt zwei
   "Kontakte" je Schiff), und ein Rechtsklick kann es angreifen.
@@ -160,6 +168,9 @@ Handelsrouten
 - **RouteManager** - für Versorgungsrouten von einem zentralen Lager: auf Routen, deren Schiffsname mit `#`
   beginnt, werden feste Lademengen jeden Spieltag aus dem Bedarf der belieferten Stadt neu berechnet. Mit
   `[routes] Apply=0` schreibt er nur `p3mod\report.txt` und ändert nichts.
+- **TripTime** - die Routenseite eines Schiffs zeigt, wie lange eine Rundreise dauert: "Route: 6,5 Tage" statt
+  "Handelsroute". Gemessen wird ab dem Laden; der Wert erscheint, sobald das Schiff einmal seine ganze Runde
+  gefahren ist (eine Runde zählt nur, wenn es dabei eine andere Stadt angelaufen hat).
 
 Städte und Hanse
 - **TownLimit** - der Auftrag "Niederlassung gründen" des Eldermanns wird bis zu 40 Städten angeboten
@@ -180,6 +191,8 @@ Städte und Hanse
   an Erfahrung").
 - **JoinRichtfest** - die Richtfest-Briefe eines Spieltags werden zu einem Brief ("12 Fachwerkhäuser und
   3 Kaufmannshäuser wurden heute in Lübeck fertiggestellt.").
+- **JoinLaunches** (aus) - ebenso die Stapellauf-Briefe eines Tages ("3 Koggen und 1 Holk sind heute in Lübeck
+  vom Stapel gelaufen.").
 - **Workers** - Betriebe bekommen ihre Arbeiter schneller: bis zu 24 Arbeiter am Tag statt 12
   (`[workers] HireFactor`).
 
@@ -221,6 +234,16 @@ Dateien mit "karacke" im Namen unter `images`, `iso\lcr` und `Videos`. Spielstä
 Karacken bleiben als sehr große Holks, gegründete Städte bleiben.
 
 ## Änderungen
+
+**2026.12.12**
+- Neu: **TripTime** - die Routenseite zeigt die Dauer einer Rundreise ("Route: 6,5 Tage").
+- Neu: **PirateBands** - die Zahl der Piratenbanden ist einstellbar (`[pirates] Bands`, ab Werk aus).
+- Neu: **AutoNames** - neue Schiffe werden ohne Namensfenster getauft (ab Werk aus).
+- Neu: **JoinLaunches** - die Stapellauf-Briefe eines Tages werden zu einem Brief (ab Werk aus).
+- Kann das Spiel nicht in seinen Ordner schreiben, schreibt die Mod Protokoll, Forschungsstände und
+  Bildschirmdateien nach `%LOCALAPPDATA%\p3mod\`; eine unbekannte Fassung des Spiels wird im Protokoll genannt,
+  statt dass die Mod stumm bleibt.
+- Fehlerkorrektur: "1 Arten werden Euch nicht zugestellt" heißt jetzt "1 Art wird ...".
 
 **2026.12.11**
 - Alles auf Deutsch: auch das Protokoll `p3mod\p3mod.log` ist jetzt deutsch.
