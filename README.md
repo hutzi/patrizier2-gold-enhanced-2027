@@ -199,6 +199,19 @@ Städte und Hanse
 Bild und Start
 - **Display** - Bildschirmgröße und Fenstermodus, siehe oben.
 - **NoIntro** - die Videos beim Start werden übersprungen.
+- **AutoSaves** - die letzten drei Autospeicherungen bleiben erhalten: die neueste heißt wie immer AUTO, die
+  älteren AUTO 2 und AUTO 3 (`[autosave] Slots`, 2 bis 9).
+
+Fehler des Originalspiels
+- **FixArtillery** - im Seegefecht können alle Waffenplätze eines Schiffs getroffen werden, und ein Treffer
+  beschädigt die Waffen der getroffenen Seite (im Original blieben manche Plätze immer heil, und Treffer trafen
+  oft die Waffen der anderen Seite).
+- **FixSiegeBeggars** - eine abgewehrte Belagerung hebt die Zufriedenheit der Reichen, Wohlhabenden und Armen,
+  aber nicht mehr dauerhaft die der Bettler.
+- **FixRouteFiles** - ungepackt gespeicherte Handelsrouten-Dateien lassen sich wieder laden.
+- **FixPatrolLetter** - ein Brief des Patrouillen-Auftrags trägt eine unsinnige Stadt; sobald er in der
+  Briefliste stand, stürzte das Spiel bei jedem Öffnen der Liste ab, auch nach dem Laden. Jetzt fehlt dort nur
+  der Stadtname.
 
 ## Forschung
 
@@ -240,6 +253,10 @@ Karacken bleiben als sehr große Holks, gegründete Städte bleiben.
 - Neu: **PirateBands** - die Zahl der Piratenbanden ist einstellbar (`[pirates] Bands`, ab Werk aus).
 - Neu: **AutoNames** - neue Schiffe werden ohne Namensfenster getauft (ab Werk aus).
 - Neu: **JoinLaunches** - die Stapellauf-Briefe eines Tages werden zu einem Brief (ab Werk aus).
+- Neu: **AutoSaves** - die letzten drei Autospeicherungen bleiben erhalten (AUTO, AUTO 2, AUTO 3).
+- Fehler des Originalspiels behoben: Waffenplätze im Seegefecht (**FixArtillery**), Bettler nach einer
+  Belagerung (**FixSiegeBeggars**), ungepackte Routendateien (**FixRouteFiles**), Absturz der Briefliste nach
+  dem Patrouillen-Auftrag (**FixPatrolLetter**).
 - Kann das Spiel nicht in seinen Ordner schreiben, schreibt die Mod Protokoll, Forschungsstände und
   Bildschirmdateien nach `%LOCALAPPDATA%\p3mod\`; eine unbekannte Fassung des Spiels wird im Protokoll genannt,
   statt dass die Mod stumm bleibt.
@@ -293,6 +310,8 @@ Frühere Versionen (nur Patrizier II Gold)
 ## Dank
 
 - [DDrawCompat](https://github.com/narzoul/DDrawCompat) von narzoul (0BSD) - unverändert als `ddraw.dll` dabei.
+- Die Ursachen der behobenen Fehler des Originalspiels hat die [P3Modding](https://github.com/P3Modding)-Gemeinschaft
+  gefunden und beschrieben.
 - Patrizier II / Patrician III ist ein Spiel von Ascaron Entertainment. Dies ist eine inoffizielle Fan-Mod; sie
   enthält keine Dateien des Originalspiels.
 
