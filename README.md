@@ -191,6 +191,8 @@ Städte und Hanse
   "Ehepartner spendet alle 30 Tage dasselbe". Angekreuzt wiederholt Euer Ehepartner Eure letzte Speisung dort alle
   `[church] FeedDays` Tage, mit den Waren aus Eurem Kontor und Euren Schiffen in der Stadt. Kästchen und Speisung
   bleiben auch nach dem Laden erhalten.
+- **DowryCarrack** (aus) - die Mitgift einer Hochzeit ist immer eine Karacke, statt eines kleineren Schiffs je
+  nach Größe Eurer Flotte (braucht `Karacke=1`).
 - **SpouseStanding** (aus) - verheiratet gewinnt Ihr in der Heimatstadt jeden Tag etwas Ansehen, und bei der
   Bürgermeisterwahl dort zählt Ihr ein Zehntel mehr.
 - **SiegeWarning** (aus) - fällt die Laune des Landesfürsten gegen eine Stadt mit Eurem Kontor in die letzte Stufe
@@ -297,6 +299,7 @@ Karacken bleiben als sehr große Holks, gegründete Städte bleiben.
 - Neu: **SpouseSteward** - der Ehepartner führt das Kontor der Heimatstadt, der Verwalter kostet nichts (ab Werk aus).
 - Neu: **AutoBid** - ein Kästchen im Versteigerungssaal bietet für Euch mit (ab Werk aus).
 - Neu: **SpouseFeeding** - der Ehepartner wiederholt Eure Armenspeisung alle 30 Tage (ab Werk aus).
+- Neu: **DowryCarrack** - die Mitgift einer Hochzeit ist immer eine Karacke (ab Werk aus).
 - Neu: **SpouseStanding** - verheiratet mehr Ansehen und Gewicht bei der Bürgermeisterwahl (ab Werk aus).
 - Neu: **SiegeWarning** - ein Brief, bevor der Landesfürst eine Stadt mit Eurem Kontor belagert (ab Werk aus).
 - Neu: **CreditHint** - der Brief zum Warenkredit nennt die voraussichtliche Rückzahlung.
