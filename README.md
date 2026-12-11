@@ -9,7 +9,7 @@ Mods & Fixes für **Patrizier II Gold** (deutsche CD-Version): moderne Bildschir
 Forschung in der Schule, ein fünfter Schiffstyp, bessere Handelsrouten und viele Fehlerkorrekturen. **Jede
 Änderung lässt sich abschalten** in `p3mod\p3mod.ini`.
 
-Version **2026.12.16**
+Version **2026.12.17**
 
 - Für **Patrizier II Gold** mit Add-On 1.1 (`Patrizier 2.exe` vom 06.01.2003).
 - Wirkt nur im Speicher: exe, Archive und Spielstände werden nie verändert, keine Datei des Spiels überschrieben.
@@ -100,7 +100,7 @@ Handelsrouten
 - **FillShip / FillOffice** (aus) - "lade N" = bis N an Bord; "entlade N" = bis N im Kontor (Spiel: bei jedem
   Besuch N mehr).
 - **RouteManager** - für Schiffe namens `+...` ein täglicher Versorgungsplan in `p3mod\report.txt`; mit
-  `[routes] Apply=1` werden ihre Routenmengen täglich neu gesetzt. Schiffsnamen nehmen nur Buchstaben, Ziffern,
+  `[routes] Apply=1` werden Lade- und feste Entlademengen täglich neu gesetzt. Schiffsnamen nehmen nur Buchstaben, Ziffern,
   Leerzeichen, `-` und `+` an.
 - **TripTime** - die Routenseite zeigt die Dauer einer Rundreise ("Route: 6,5 Tage").
 
@@ -166,6 +166,10 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 "karacke"-Dateien unter `images`, `iso\lcr` und `Videos`. Spielstände bleiben ladbar.
 
 ## Änderungen
+
+**2026.12.17**
+- Der RouteManager setzt auch einen festen Entladeauftrag am Zielhalt (mit **FillOffice**: den Bestand, der erreicht
+  werden soll, sonst die geladene Menge) - nichts bleibt an Bord, das Kontor wächst nicht endlos. "max" bleibt, wie es ist.
 
 **2026.12.16**
 - Forschungs- und Gründungsfenster zeigen als Mauszeiger die Feder des Spiels statt des Windows-Pfeils.
