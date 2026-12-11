@@ -170,6 +170,9 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 **2026.12.17**
 - Der RouteManager setzt auch einen festen Entladeauftrag am Zielhalt (mit **FillOffice**: den Bestand, der erreicht
   werden soll, sonst die geladene Menge) - nichts bleibt an Bord, das Kontor wächst nicht endlos. "max" bleibt, wie es ist.
+- Der RouteManager misst die Rundreise wie TripTime (seine eigene Messung konnte sie verpassen) und plant sofort,
+  sobald die erste Runde bekannt ist. Mit TripTime zeigt die Überschrift der Routenseite: "Misst Rundreise" bis dahin,
+  "Nicht verwaltbar", wenn eine `+`-Route nicht passt (zwei Halte in zwei Städten, Kontor-Laden am einen, Kontor-Entladen am anderen).
 
 **2026.12.16**
 - Forschungs- und Gründungsfenster zeigen als Mauszeiger die Feder des Spiels statt des Windows-Pfeils.
