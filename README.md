@@ -9,7 +9,7 @@ Mods & Fixes für **Patrizier II Gold** (deutsche CD-Version): moderne Bildschir
 Forschung in der Schule, ein fünfter Schiffstyp, bessere Handelsrouten und viele Fehlerkorrekturen. **Jede
 Änderung lässt sich abschalten** in `p3mod\p3mod.ini`.
 
-Version **2026.12.14**
+Version **2026.12.15**
 
 - Für **Patrizier II Gold** mit Add-On 1.1 (`Patrizier 2.exe` vom 06.01.2003).
 - Wirkt nur im Speicher: exe, Archive und Spielstände werden nie verändert, keine Datei des Spiels überschrieben.
@@ -140,6 +140,7 @@ Fehler des Originalspiels
 - **FixBathHouse** - Bestechungen im Badehaus wirken wie gedacht.
 - **FixMarketHall** - die Markthalle zeigt die Produktion einer Woche, nicht eines Tages.
 - **FixMoneyOverflow** - keine negativen Werte über 2.147.483.647 Gold; Bargeld bis `[money] MaxCash`.
+- **FixFishCost** - die Kosten eines Walfang-Fischers werden nach dem Wert auf Fisch und Tran verteilt (Spiel: 60 / 40).
 
 ## Forschung
 
@@ -162,6 +163,10 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 "karacke"-Dateien unter `images`, `iso\lcr` und `Videos`. Spielstände bleiben ladbar.
 
 ## Änderungen
+
+**2026.12.15**
+- Neue Korrektur: **FixFishCost** - im Kontor sieht Fisch eines Walfang-Fischers nicht mehr viel zu teuer und Tran
+  nicht mehr viel zu billig aus; die Kosten werden nach dem Wert verteilt (etwa halb und halb).
 
 **2026.12.14**
 - Korrektur: mit **WeaponPlaces** konnte ein Kraier keinen Konvoi mehr führen; die Schwelle ist jetzt 40
