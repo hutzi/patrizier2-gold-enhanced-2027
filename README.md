@@ -173,6 +173,8 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 - Der RouteManager misst die Rundreise wie TripTime (seine eigene Messung konnte sie verpassen) und plant sofort,
   sobald die erste Runde bekannt ist. Mit TripTime zeigt die Überschrift der Routenseite: "Misst Rundreise" bis dahin,
   "Nicht verwaltbar", wenn eine `+`-Route nicht passt (zwei Halte in zwei Städten, Kontor-Laden am einen, Kontor-Entladen am anderen).
+- RouteManager: was der Verwalter zurückhält (eine Ware, die er erst über einer Menge verkauft), zählt nicht mehr als
+  Vorrat für die Stadt; das Kontor wird zusätzlich dazu bis zum Ziel gefüllt.
 
 **2026.12.16**
 - Forschungs- und Gründungsfenster zeigen als Mauszeiger die Feder des Spiels statt des Windows-Pfeils.
