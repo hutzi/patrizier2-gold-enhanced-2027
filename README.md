@@ -159,6 +159,8 @@ Schiffe und See
   Mit Forschung beginnen sie mit dem Tempo des Spiels, und die Forschung "Waffenschmiede" steigert es.
 - **WeaponPlaces** - andere Anzahl von Waffenplätzen je Schiffstyp und Ausbaustufe (groß+klein: Schnigge
   0 / 0+2 / 0+4, Kraier 0 / 0+2 / 2+2, Kogge 2+2 / 4 / 6+2, Holk 4 / 6 / 8+2, Karacke 6 / 8 / 12). `[battle]`.
+  Das Führungsschiff eines Konvois braucht dann Feuerkraft 40 statt 67, so kann ein Kraier weiter einen führen
+  (`[battle] ConvoyPower`).
 - **WeaponDamage** - alle Schiffswaffen richten 150 % Schaden an, damit Gefechte mit weniger Waffen nicht länger
   dauern. `[battle] DamagePercent`.
 
@@ -298,6 +300,8 @@ Karacken bleiben als sehr große Holks, gegründete Städte bleiben.
 ## Änderungen
 
 **2026.12.14**
+- Korrektur: mit **WeaponPlaces** erreichte ein Kraier die Feuerkraft für das Führungsschiff eines Konvois (67) nicht
+  mehr; die Schwelle ist jetzt 40 (`[battle] ConvoyPower`).
 - Korrektur: auf der Seekarte stehen einstellige Zahlen im Stadtbanner gleichmäßig um das Schiff (beide 4 Pixel weiter links).
 
 **2026.12.13**
