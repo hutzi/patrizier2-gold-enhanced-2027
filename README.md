@@ -9,7 +9,7 @@ Mods & Fixes für **Patrizier II Gold** (deutsche CD-Version): moderne Bildschir
 Forschung in der Schule, ein fünfter Schiffstyp, bessere Handelsrouten und viele Fehlerkorrekturen. **Jede
 Änderung lässt sich abschalten** in `p3mod\p3mod.ini`.
 
-Version **2026.12.15**
+Version **2026.12.16**
 
 - Für **Patrizier II Gold** mit Add-On 1.1 (`Patrizier 2.exe` vom 06.01.2003).
 - Wirkt nur im Speicher: exe, Archive und Spielstände werden nie verändert, keine Datei des Spiels überschrieben.
@@ -163,6 +163,9 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 "karacke"-Dateien unter `images`, `iso\lcr` und `Videos`. Spielstände bleiben ladbar.
 
 ## Änderungen
+
+**2026.12.16**
+- Forschungs- und Gründungsfenster zeigen als Mauszeiger die Feder des Spiels statt des Windows-Pfeils.
 
 **2026.12.15**
 - Neue Korrektur: **FixFishCost** - im Kontor sieht Fisch eines Walfang-Fischers nicht mehr viel zu teuer und Tran
