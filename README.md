@@ -98,7 +98,7 @@ Handelsrouten
 - **RepairDetour** - beschädigte Schiffe laufen einen Halt nur zur Reparatur an.
 - **IceKeepRoutes** - Eis bricht keine Handelsrouten mehr ab.
 - **FillShip / FillOffice** (aus) - "lade N" = bis N an Bord; "entlade N" = bis N im Kontor.
-- **RouteManager** - Routen von Schiffen namens `#...` bekommen ihre Lademengen täglich neu berechnet. `[routes]`.
+- **RouteManager** - Routen von Schiffen namens `+...` bekommen ihre Lademengen täglich neu berechnet. `[routes]`.
 - **TripTime** - die Routenseite zeigt die Dauer einer Rundreise ("Route: 6,5 Tage").
 
 Städte, Familie und Hanse
@@ -166,6 +166,7 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 
 **2026.12.16**
 - Forschungs- und Gründungsfenster zeigen als Mauszeiger die Feder des Spiels statt des Windows-Pfeils.
+- RouteManager: das Präfix für Schiffsnamen ist jetzt `+` (`[routes] Prefix`); die Namensfelder des Spiels nehmen kein `#` an.
 
 **2026.12.15**
 - Neue Korrektur: **FixFishCost** - im Kontor sieht Fisch eines Walfang-Fischers nicht mehr viel zu teuer und Tran
