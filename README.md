@@ -97,8 +97,11 @@ Handelsrouten
 - **RepairEveryStop** - Routenschiffe unter 90 % werden an jedem Halt mit Werft repariert.
 - **RepairDetour** - beschädigte Schiffe laufen einen Halt nur zur Reparatur an.
 - **IceKeepRoutes** - Eis bricht keine Handelsrouten mehr ab.
-- **FillShip / FillOffice** (aus) - "lade N" = bis N an Bord; "entlade N" = bis N im Kontor.
-- **RouteManager** - Routen von Schiffen namens `+...` bekommen ihre Lademengen täglich neu berechnet. `[routes]`.
+- **FillShip / FillOffice** (aus) - "lade N" = bis N an Bord; "entlade N" = bis N im Kontor (Spiel: bei jedem
+  Besuch N mehr).
+- **RouteManager** - für Schiffe namens `+...` ein täglicher Versorgungsplan in `p3mod\report.txt`; mit
+  `[routes] Apply=1` werden ihre Routenmengen täglich neu gesetzt. Schiffsnamen nehmen nur Buchstaben, Ziffern,
+  Leerzeichen, `-` und `+` an.
 - **TripTime** - die Routenseite zeigt die Dauer einer Rundreise ("Route: 6,5 Tage").
 
 Städte, Familie und Hanse
