@@ -9,7 +9,7 @@ Mods & Fixes für **Patrizier II Gold** (deutsche CD-Version): moderne Bildschir
 Forschung in der Schule, ein fünfter Schiffstyp, bessere Handelsrouten und viele Fehlerkorrekturen. **Jede
 Änderung lässt sich abschalten** in `p3mod\p3mod.ini`.
 
-Version **2026.12.18**
+Version **2026.12.19**
 
 - Für **Patrizier II Gold** mit Add-On 1.1 (`Patrizier 2.exe` vom 06.01.2003).
 - Wirkt nur im Speicher: exe, Archive und Spielstände werden nie verändert, keine Datei des Spiels überschrieben.
