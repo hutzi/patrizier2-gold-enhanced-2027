@@ -179,6 +179,11 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 
 ## Änderungen
 
+**2026.12.20**
+- Änderung: die Forschung **Stadtplanung** hat drei Stufen: 1 Import, 2 Importe, dann bei einer Stadtgründung eine
+  vierte Ware mit hoher Leistung (statt der üblichen drei). Waren mit normaler Leistung schaltet sie nicht mehr frei.
+  Ein Spiel, das Stufe 4 erreicht hatte, zählt als Stufe 3.
+
 **2026.12.19**
 - Fehlerbehebung: der seltene Absturz in `ddraw_Dll.dll`. Die obere Leiste wird 2276 Pixel breit (Width - 284) aus einem
   Bild von 996 gezeichnet; das Spiel las jede Zeile über das Bildende hinaus und stürzte ab, wenn dort kein Speicher
