@@ -22,6 +22,7 @@ Version **2026.12.18**
   <img src="docs/screens/5_seekarte.jpg" width="49%" alt="Die Seekarte füllt einen breiten Bildschirm">
   <img src="docs/screens/6_wohnhaeuser.jpg" width="49%" alt="Übersicht: die Wohnhäuser Eurer Kontorstädte">
   <img src="docs/screens/7_betriebe.jpg" width="49%" alt="Übersicht: Eure Betriebe, rot wo eine Ware fehlt">
+  <img src="docs/screens/8_hanse.jpg" width="49%" alt="Übersicht: die Waren der Hanse, was zuerst ausgeht">
 </p>
 
 ## Installation
