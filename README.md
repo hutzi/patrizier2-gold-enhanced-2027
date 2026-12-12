@@ -182,6 +182,9 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 
 ## Änderungen
 
+**2026.12.21**
+- Fehlerbehebung: die AdminCopy-Knöpfe und ihre Zeile erschienen auf jeder Seite des Kontors; jetzt nur noch auf "Kontorhandel".
+
 **2026.12.20**
 - Änderung: die Forschung **Stadtplanung** hat drei Stufen: 1 Import, 2 Importe, dann bei einer Stadtgründung eine
   vierte Ware mit hoher Leistung (statt der üblichen drei). Waren mit normaler Leistung schaltet sie nicht mehr frei.
