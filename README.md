@@ -9,7 +9,7 @@ Mods & Fixes für **Patrizier II Gold** (deutsche CD-Version): moderne Bildschir
 Forschung in der Schule, ein fünfter Schiffstyp, bessere Handelsrouten und viele Fehlerkorrekturen. **Jede
 Änderung lässt sich abschalten** in `p3mod\p3mod.ini`.
 
-Version **2026.12.17**
+Version **2026.12.18**
 
 - Für **Patrizier II Gold** mit Add-On 1.1 (`Patrizier 2.exe` vom 06.01.2003).
 - Wirkt nur im Speicher: exe, Archive und Spielstände werden nie verändert, keine Datei des Spiels überschrieben.
@@ -128,6 +128,8 @@ Briefe und Zahlen
 - **JoinLaunches** (aus) - ein Brief für alle Stapelläufe eines Tages.
 - **WeekSummary** - der Wochenbrief der Kosten endet mit Ausgaben, Einnahmen und Saldo.
 - **ThousandsSep** - Tausenderpunkte in der Bilanz und im Wochenbrief der Kosten.
+- **Overview** - zwei Knöpfe unter den Knöpfen des Seitenfelds: was jedes Eurer Kontore lagert (Platz, wie voll,
+  größte Posten) und die Wohnhäuser jeder Kontorstadt (Fachwerk, Giebel, Kaufmann: wie viele, wie voll, im Bau).
 
 Steuerung und Start
 - **Display** - Bildschirmgröße und Fenstermodus, siehe oben.
@@ -166,6 +168,13 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 "karacke"-Dateien unter `images`, `iso\lcr` und `Videos`. Spielstände bleiben ladbar.
 
 ## Änderungen
+
+**2026.12.18**
+- Neu: **Overview** - zwei Knöpfe in der leeren Reihe des Seitenfelds öffnen eine Liste über alle Städte mit
+  Eurem Kontor: „Lager“ (gelagerte Last, Platz samt Lagerhäusern im Bau, wie voll, die drei größten Posten;
+  nach Lagermenge sortiert, so seht Ihr, wo sich Waren stauen) und „Wohnhäuser“ (Fachwerk-, Giebel- und
+  Kaufmannshäuser je Stadt, wie voll sie sind und wie viele gebaut werden; rot = voll, mehr bauen). Ein Klick
+  auf eine Spalte sortiert.
 
 **2026.12.17**
 - Der RouteManager setzt auch einen festen Entladeauftrag am Zielhalt (mit **FillOffice**: den Bestand, der erreicht
