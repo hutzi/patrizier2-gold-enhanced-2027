@@ -122,6 +122,8 @@ Städte, Familie und Hanse
 - **NoRivalTowns** - andere Kaufleute gründen keine Städte mehr.
 - **AldermanEnvoy** - als Eldermann der Hanse verhandelt Ihr am Tor jeder Stadt mit dem Abgesandten des Landesfürsten
   (im Spiel: nur in der Heimatstadt oder als Bürgermeister der Stadt); die Belagerungswarnung sagt, wo er mit Euch verhandelt.
+- **BuyRivals** (aus) - der Betrieb eines Konkurrenten bekommt den Hammer über seinem Fenster: ein Klick zeigt den Preis,
+  dann kaufen oder abbrechen. Preis: `[rivalbuy] Percent` seiner Baukosten (200). Ihr braucht ein Kontor in der Stadt.
 - **NoAccusations** - keine Anklagen aus heiterem Himmel.
 - **SameDayAuctions** - Eure Versteigerungen finden am selben Tag statt. `[auctions] StartHours`.
 - **AutoBid** (aus) - ein Kästchen im Versteigerungssaal bietet für Euch mit.
@@ -184,6 +186,12 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 - Neu: **AldermanEnvoy** (ab Werk aus) - als Eldermann der Hanse verhandelt Ihr am Tor jeder Stadt mit dem Abgesandten
   des Landesfürsten (Warenverkauf, Lieferverträge; Geschenke bleiben Sache des Bürgermeisters). Sein Text dort und die
   Belagerungswarnung sagen es.
+- Neu: **BuyRivals** (ab Werk aus) - einen Betrieb eines Konkurrenten anklicken, dann den Hammer über seinem Fenster:
+  ein kleines Fenster zeigt den Preis (`[rivalbuy] Percent` der Baukosten, ab Werk 200) mit Kaufen und Abbrechen. Der
+  Kauf übergibt Betrieb, Arbeiter und Geld wie eine Versteigerung. Ihr braucht ein Kontor in der Stadt; ein Betrieb im
+  Bau oder in einer Versteigerung lässt sich nicht kaufen.
+- Fehlerbehebung: **AldermanEnvoy** prüft das echte Amt des Eldermanns (wen die Hanse gewählt hat), nicht ein Merkmal,
+  das jeder Kaufmann hatte.
 
 **2026.12.18**
 - Neu: **Overview** - vier Knöpfe in der leeren Reihe des Seitenfelds öffnen eine Liste über alle Städte mit
