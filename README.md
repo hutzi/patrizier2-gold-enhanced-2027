@@ -120,6 +120,8 @@ Städte, Familie und Hanse
 - **TownWareFix** - eine neue Stadt bekommt die richtigen Betriebe.
 - **TownPicker** - Waren und Importe einer neuen Stadt selbst wählen. `[towns]`.
 - **NoRivalTowns** - andere Kaufleute gründen keine Städte mehr.
+- **AldermanEnvoy** - als Eldermann der Hanse verhandelt Ihr am Tor jeder Stadt mit dem Abgesandten des Landesfürsten
+  (im Spiel: nur in der Heimatstadt oder als Bürgermeister der Stadt); die Belagerungswarnung sagt, wo er mit Euch verhandelt.
 - **NoAccusations** - keine Anklagen aus heiterem Himmel.
 - **SameDayAuctions** - Eure Versteigerungen finden am selben Tag statt. `[auctions] StartHours`.
 - **AutoBid** (aus) - ein Kästchen im Versteigerungssaal bietet für Euch mit.
@@ -173,6 +175,15 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 "karacke"-Dateien unter `images`, `iso\lcr` und `Videos`. Spielstände bleiben ladbar.
 
 ## Änderungen
+
+**2026.12.19**
+- Fehlerbehebung: der seltene Absturz in `ddraw_Dll.dll`. Die obere Leiste wird 2276 Pixel breit (Width - 284) aus einem
+  Bild von 996 gezeichnet; das Spiel las jede Zeile über das Bildende hinaus und stürzte ab, wenn dort kein Speicher
+  war. Die Mod macht das Bild jetzt so breit wie die Leiste (wiederholt, es sieht gleich aus) und gibt `textures.ini`
+  die Größen der Bilder, die sie macht.
+- Neu: **AldermanEnvoy** (ab Werk aus) - als Eldermann der Hanse verhandelt Ihr am Tor jeder Stadt mit dem Abgesandten
+  des Landesfürsten (Warenverkauf, Lieferverträge; Geschenke bleiben Sache des Bürgermeisters). Sein Text dort und die
+  Belagerungswarnung sagen es.
 
 **2026.12.18**
 - Neu: **Overview** - vier Knöpfe in der leeren Reihe des Seitenfelds öffnen eine Liste über alle Städte mit
