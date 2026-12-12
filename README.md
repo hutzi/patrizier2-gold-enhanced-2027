@@ -20,6 +20,8 @@ Version **2026.12.18**
   <img src="docs/screens/3_neue_stadt.jpg" width="49%" alt="Die Waren einer neuen Stadt wählen">
   <img src="docs/screens/4_breitbild.jpg" width="49%" alt="Die Stadtansicht bei 4636 Pixeln Breite">
   <img src="docs/screens/5_seekarte.jpg" width="49%" alt="Die Seekarte füllt einen breiten Bildschirm">
+  <img src="docs/screens/6_wohnhaeuser.jpg" width="49%" alt="Übersicht: die Wohnhäuser Eurer Kontorstädte">
+  <img src="docs/screens/7_betriebe.jpg" width="49%" alt="Übersicht: Eure Betriebe, rot wo eine Ware fehlt">
 </p>
 
 ## Installation
@@ -129,7 +131,8 @@ Briefe und Zahlen
 - **WeekSummary** - der Wochenbrief der Kosten endet mit Ausgaben, Einnahmen und Saldo.
 - **ThousandsSep** - Tausenderpunkte in der Bilanz und im Wochenbrief der Kosten.
 - **Overview** - zwei Knöpfe unter den Knöpfen des Seitenfelds: was jedes Eurer Kontore lagert (Platz, wie voll,
-  größte Posten) und die Wohnhäuser jeder Kontorstadt (Fachwerk, Giebel, Kaufmann: wie viele, wie voll, im Bau).
+  größte Posten), die Wohnhäuser jeder Kontorstadt (Fachwerk, Giebel, Kaufmann: wie viele, wie voll, im Bau) und
+  Eure Betriebe (Arbeiter, fehlende Ware). Filter und Suche nach Stadt.
 
 Steuerung und Start
 - **Display** - Bildschirmgröße und Fenstermodus, siehe oben.
@@ -171,10 +174,14 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 
 **2026.12.18**
 - Neu: **Overview** - zwei Knöpfe in der leeren Reihe des Seitenfelds öffnen eine Liste über alle Städte mit
-  Eurem Kontor: „Lager“ (gelagerte Last, Platz samt Lagerhäusern im Bau, wie voll, die drei größten Posten;
+  Eurem Kontor: „Lager“ (gelagerte Last, Platz samt Lagerhäusern im Bau, wie voll, die sechs größten Posten;
   nach Lagermenge sortiert, so seht Ihr, wo sich Waren stauen) und „Wohnhäuser“ (Fachwerk-, Giebel- und
   Kaufmannshäuser je Stadt, wie voll sie sind und wie viele gebaut werden; rot = voll, mehr bauen). Ein Klick
-  auf eine Spalte sortiert.
+  auf eine Spalte sortiert. Dazu „Betriebe“ (Eure Betriebe je Stadt und Art, Arbeiter von der Höchstzahl, im Bau;
+  rot = eine Ware, die die Art braucht, fehlt im Kontor, z. B. Viehzucht ohne Salz oder Holz; orange = unter 90 %
+  Arbeiter). Ein Kästchen je Seite zeigt nur, was Euch braucht (mehr als Platz / ab 80 % voll / unter 90 % oder
+  Ware fehlt); Tippen wählt Städte nach dem Namen (Rücktaste, Esc löscht). Die Knöpfe leuchten unter der Maus
+  auf wie die des Spiels und weichen dessen Knöpfen für ein Schiff oder Gebäude.
 
 **2026.12.17**
 - Der RouteManager setzt auch einen festen Entladeauftrag am Zielhalt (mit **FillOffice**: den Bestand, der erreicht
