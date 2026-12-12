@@ -130,10 +130,10 @@ Briefe und Zahlen
 - **JoinLaunches** (aus) - ein Brief für alle Stapelläufe eines Tages.
 - **WeekSummary** - der Wochenbrief der Kosten endet mit Ausgaben, Einnahmen und Saldo.
 - **ThousandsSep** - Tausenderpunkte in der Bilanz und im Wochenbrief der Kosten.
-- **Overview** - drei Knöpfe unter den Knöpfen des Seitenfelds: was jedes Eurer Kontore lagert (Platz, wie voll,
+- **Overview** - vier Knöpfe unter den Knöpfen des Seitenfelds: was jedes Eurer Kontore lagert (Platz, wie voll,
   größte Posten), die Wohnhäuser jeder Kontorstadt (Fachwerk, Giebel, Kaufmann: wie viele, wie voll, im Bau, wie
   zufrieden jede Schicht ist) und Eure Betriebe (Arbeiter, fehlende Ware, Ereignisse wie Belagerung oder Pest).
-  Filter und Suche nach Stadt.
+  Dazu die Waren der ganzen Hanse (erzeugt, verbraucht, Bilanz, wie lange die Märkte reichen). Filter und Suche.
 
 Steuerung und Start
 - **Display** - Bildschirmgröße und Fenstermodus, siehe oben.
@@ -174,7 +174,7 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 ## Änderungen
 
 **2026.12.18**
-- Neu: **Overview** - drei Knöpfe in der leeren Reihe des Seitenfelds öffnen eine Liste über alle Städte mit
+- Neu: **Overview** - vier Knöpfe in der leeren Reihe des Seitenfelds öffnen eine Liste über alle Städte mit
   Eurem Kontor: „Lager“ (gelagerte Last, Platz samt Lagerhäusern im Bau, wie voll, die sechs größten Posten;
   nach Lagermenge sortiert, so seht Ihr, wo sich Waren stauen) und „Wohnhäuser“ (Fachwerk-, Giebel- und
   Kaufmannshäuser je Stadt, wie voll sie sind und wie viele gebaut werden, dazu die Zufriedenheit jeder Schicht
@@ -183,8 +183,12 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
   Kontor, z. B. Viehzucht ohne Salz oder Holz; orange = unter 90 % Arbeiter; „Lage“ nennt rot ein Ereignis der
   Stadt - Belagerung, Pest, Hungersnot, Piraten, Blockade, Boykott, Hafen vereist -, sonst die unzufriedenste
   Schicht). Ein Kästchen je Seite zeigt nur, was Euch braucht (mehr als Platz / ab 80 % voll oder unzufrieden /
-  Ereignis, unter 90 % oder Ware fehlt); Tippen wählt Städte nach dem Namen (Rücktaste, Esc löscht). Die Knöpfe leuchten unter der Maus
-  auf wie die des Spiels und weichen dessen Knöpfen für ein Schiff oder Gebäude.
+  Ereignis, unter 90 % oder Ware fehlt); Tippen wählt Städte nach dem Namen (Rücktaste, Esc löscht).
+  „Hanse“ zählt jede Ware über alle Städte und alle Kontore zusammen: was die Betriebe je Woche erzeugen und
+  verbrauchen, was die Einwohner essen (die Tagestabelle des Spiels je Schicht), die Bilanz, den Vorrat der Märkte
+  und wie viele Tage er reicht; wo sie zuerst ausgeht und wo sie am meisten erzeugt wird. Sortiert nach dem, was
+  zuerst ausgeht - so seht Ihr, was der Hanse fehlt und welcher Betrieb sich lohnt.
+  Die Knöpfe leuchten unter der Maus auf wie die des Spiels und weichen dessen Knöpfen für ein Schiff oder Gebäude.
 - Ein Rechtsklick schließt die Fenster der Mod (Übersicht, Forschung, Stadtsuche) wie die des Spiels: auf dem
   Fenster oder irgendwo über dem Spiel; dieser Klick geht nicht ans Spiel weiter.
 
