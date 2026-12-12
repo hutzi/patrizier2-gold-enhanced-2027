@@ -125,6 +125,9 @@ Städte, Familie und Hanse
 - **BuyRivals** (aus) - Betriebe und Häuser eines Konkurrenten bekommen den Hammer über ihrem Fenster: der Konkurrent
   nennt seinen Preis, Ihr kauft oder brecht ab. Preis: `[rivalbuy] Percent` der Baukosten (300). Ihr braucht ein Kontor
   in der Stadt.
+- **AdminCopy** (aus) - zwei kleine runde Knöpfe am Ende jeder Warenzeile des Verwalters: das Fass gibt die Menge
+  dieser Zeile, die Münze ihren Preis an alle anderen Verwalter, die die Ware genauso handeln (verkaufen, einkaufen
+  oder, bei der Menge, auch nicht handeln). Richtung und der jeweils andere Wert bleiben, wie sie sind.
 - **NoAccusations** - keine Anklagen aus heiterem Himmel.
 - **SameDayAuctions** - Eure Versteigerungen finden am selben Tag statt. `[auctions] StartHours`.
 - **AutoBid** (aus) - ein Kästchen im Versteigerungssaal bietet für Euch mit.
@@ -183,6 +186,10 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 - Änderung: die Forschung **Stadtplanung** hat drei Stufen: 1 Import, 2 Importe, dann bei einer Stadtgründung eine
   vierte Ware mit hoher Leistung (statt der üblichen drei). Waren mit normaler Leistung schaltet sie nicht mehr frei.
   Ein Spiel, das Stufe 4 erreicht hatte, zählt als Stufe 3.
+- Neu: **AdminCopy** (ab Werk aus) - eine Ware einmal einstellen und weitergeben: zwei kleine Knöpfe am Ende jeder
+  Zeile des Verwalters geben die Menge (Fass) oder den Preis (Münze) an alle anderen Verwalter, die diese Ware auch
+  verkaufen, einkaufen oder (Menge) nicht handeln. Eine Zeile unten im Fenster sagt, was ein Knopf tut und wie viele
+  Verwalter den Wert bekommen haben.
 
 **2026.12.19**
 - Fehlerbehebung: der seltene Absturz in `ddraw_Dll.dll`. Die obere Leiste wird 2276 Pixel breit (Width - 284) aus einem
