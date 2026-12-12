@@ -60,6 +60,8 @@ erklärt.
   Bildschirmmodi; wählt einen davon in den Optionen. Größte Breite **4636** (Grenze der Stadtkarte).
 - 4K-Monitor mit winziger Schrift: eine kleinere Größe eintragen (z. B. 1920x1080), sie wird hochskaliert.
 - Über 2684 x 1842 wird die Seekarte vergrößert, bis sie die Ansicht füllt (`SeaMapZoom`).
+- `VBlankWait=0`: die Grafik-Engine der Steam-Fassung wartet nicht mehr vor jedem Bild auf den Bildwechsel des
+  Monitors. Die Grafik-Engine von Patrizier II Gold wartet dort nicht, der Schalter ändert darin nichts.
 - Vollbild: die Größe muss in `DDrawCompat.ini` unter `SupportedResolutions` stehen
   ([Optionen](https://github.com/narzoul/DDrawCompat/wiki/Configuration)).
 - Ersetzt "Auflösung ändern" und ähnliche Programme; deren Dateien werden angepasst. Keine veränderte exe
@@ -181,6 +183,11 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 "karacke"-Dateien unter `images`, `iso\lcr` und `Videos`. Spielstände bleiben ladbar.
 
 ## Änderungen
+
+**2026.12.22**
+- Neuer Schalter `[display] VBlankWait` (0 = ab Werk): in der Steam-Fassung wartete die Grafik-Engine vor jedem
+  Bild auf den Bildwechsel des Monitors (bis 8 ms bei 120 Hz). Patrizier II Gold wartet dort nicht, hier ändert
+  sich nichts; der Schalter ist nur mit dabei, weil beide Fassungen dieselbe Mod benutzen.
 
 **2026.12.21**
 - Fehlerbehebung: die AdminCopy-Knöpfe und ihre Zeile erschienen auf jeder Seite des Kontors; jetzt nur noch auf "Kontorhandel".
