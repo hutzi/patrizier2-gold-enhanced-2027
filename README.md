@@ -213,6 +213,10 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
   Rundreise und die Lage (auf See / im Hafen, oder was nicht stimmt: zu voll - Schiffe dazu, Rundreise noch nicht
   gemessen, keine feste Menge, kein Kontor am Ziel, ein Schiff mit dem Präfix, das keine Route über zwei Städte
   fährt). Filter: nur ab 80 % oder mit Problem. Man muss die Konvois nicht mehr einzeln anklicken.
+- Neu: ein Klick auf eine Route dort zeigt ihre Waren (Zielstadt, Bedarf pro Tag, im Kontor, Auftrag jetzt, Plan),
+  und jede bekommt mit -10 / -1 / +1 / +10 ein Extra: der Plan hält so viel Last bzw. Fass mehr im Zielkontor vor
+  (Holz +50: die Route bringt, was die Stadt braucht, und 50 auf Vorrat, danach nur, was fehlt). Der Plan wird
+  sofort neu gemacht. Gemerkt nach dem Namen der Route in p3mod\routeplus.txt.
 - Fehlerbehebung: report.txt gab jedem Konvoi den doppelten Laderaum, „MORE THAN THE CONVOY CAN CARRY“ kam also erst
   bei doppelter Last.
 
