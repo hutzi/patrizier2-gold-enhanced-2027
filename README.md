@@ -188,9 +188,13 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 ## Änderungen
 
 **2026.12.23**
-- Fehlerbehebung: das erforschte Lager (Lagerhaltung) zählte für Diebe wie mehr als zwei Lagerhäuser: ein Einbruch,
-  den ein Konkurrent gegen Euer Kontor in Auftrag gibt, gelang in etwa 40 % der Fälle (ein Kontor ohne Lagerhaus
-  ist im Spiel meist sicher). Diebe sehen das Lager jetzt ohne die Forschung.
+- Fehlerbehebung: das erforschte Lager (Lagerhaltung) zählte für Diebe wie mehr als zwei Lagerhäuser. Im Spiel
+  werden Waren erst ab zwei Lagerhäusern aus einem Kontor gestohlen; mit der Forschung war jedes Kontor mit Waren
+  gefährdet, mehrere Diebstähle pro Woche. Dasselbe galt für Einbrüche,
+  die ein Konkurrent in Auftrag gibt. Diebe sehen das Lager jetzt ohne die Forschung.
+- Fehlerbehebung: mit AutoSaves=1 blieb der Forschungsstand bei „AUTO“, wenn die Autospeicherungen weiterrückten
+  (AUTO -> AUTO 2 ...): wer eine ältere Autospeicherung lud, begann die Forschung leer, und das nächste Speichern
+  behielt sie leer. Der Stand rückt jetzt mit seiner Autospeicherung mit.
 
 **2026.12.22**
 - Neuer Schalter `[display] VBlankWait` (0 = ab Werk): in der Steam-Fassung wartete die Grafik-Engine vor jedem
