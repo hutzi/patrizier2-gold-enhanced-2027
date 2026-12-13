@@ -99,7 +99,8 @@ Schiffe und See
 - **WeaponDamage** - Waffen richten 150 % Schaden an. `[battle] DamagePercent`.
 
 Handelsrouten
-- **RepairEveryStop** - Routenschiffe unter 90 % werden an jedem Halt mit Werft repariert.
+- **RepairEveryStop** - Routenschiffe unter 90 % werden an jedem Halt mit Werft repariert; eine Route mit Halten,
+  die "reparieren" haben, nur dort.
 - **RepairDetour** - beschädigte Schiffe laufen einen Halt nur zur Reparatur an.
 - **IceKeepRoutes** - Eis bricht keine Handelsrouten mehr ab.
 - **FillShip / FillOffice** (aus) - "lade N" = bis N an Bord; "entlade N" = bis N im Kontor (Spiel: bei jedem
@@ -188,6 +189,9 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 - Neuer Schalter `[display] VBlankWait` (0 = ab Werk): in der Steam-Fassung wartete die Grafik-Engine vor jedem
   Bild auf den Bildwechsel des Monitors (bis 8 ms bei 120 Hz). Patrizier II Gold wartet dort nicht, hier ändert
   sich nichts; der Schalter ist nur mit dabei, weil beide Fassungen dieselbe Mod benutzen.
+- Änderung: mit RepairEveryStop wird eine Route, die Halte mit "reparieren" hat, nur an diesen Halten repariert
+  (bisher an jedem Halt mit Werft - eine langsame Werft konnte ein Schiff wochenlang festhalten). Routen ohne Haken
+  reparieren weiter überall.
 
 **2026.12.21**
 - Fehlerbehebung: die AdminCopy-Knöpfe und ihre Zeile erschienen auf jeder Seite des Kontors; jetzt nur noch auf "Kontorhandel".
