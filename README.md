@@ -198,6 +198,10 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 - Fehlerkorrektur (Originalspiel): die Ladung mehrerer Eurer Schiffe zusammengezählt (Schiffsauswahl im
   Handelsrouten- und Schiffsfenster) ließ das Spiel abstürzen, wenn alle zusammen weniger als ein Fass einer Ware
   hatten (ein Rest von 1-199 Einheiten). So ein Rest zählt für den Durchschnittspreis jetzt als ein Fass.
+- Fehlerkorrektur (Originalspiel): ein Konvoi behielt Schiffstyp und Laderaum eines Schiffs, das man herausnahm.
+  Nach dem Entfernen eines Holks galt ein Konvoi aus Kraiern weiter als zu groß für den Fluss, und seine
+  Handelsroute nach Köln fuhr nie los. Eure Konvois werden jetzt vor jeder Routen-Entscheidung aus den Schiffen
+  neu gezählt, die wirklich darin sind.
 
 **2026.12.22**
 - Neuer Schalter `[display] VBlankWait` (0 = ab Werk): in der Steam-Fassung wartete die Grafik-Engine vor jedem
