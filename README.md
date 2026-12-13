@@ -189,6 +189,7 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 - Neuer Schalter `[display] VBlankWait` (0 = ab Werk): in der Steam-Fassung wartete die Grafik-Engine vor jedem
   Bild auf den Bildwechsel des Monitors (bis 8 ms bei 120 Hz). Patrizier II Gold wartet dort nicht, hier ändert
   sich nichts; der Schalter ist nur mit dabei, weil beide Fassungen dieselbe Mod benutzen.
+- Fehlerbehebung: eine Karacke im Bau hieß in der Seitenleiste der Werft (das Schiff, das gerade gebaut wird) "Holk".
 - Änderung: mit RepairEveryStop wird eine Route, die Halte mit "reparieren" hat, nur an diesen Halten repariert
   (bisher an jedem Halt mit Werft - eine langsame Werft konnte ein Schiff wochenlang festhalten). Routen ohne Haken
   reparieren weiter überall.
