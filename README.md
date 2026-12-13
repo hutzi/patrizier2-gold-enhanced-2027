@@ -62,7 +62,7 @@ erklärt.
 - Über 2684 x 1842 wird die Seekarte vergrößert, bis sie die Ansicht füllt (`SeaMapZoom`).
 - `VBlankWait=0`: die Grafik-Engine der Steam-Fassung wartet nicht mehr vor jedem Bild auf den Bildwechsel des
   Monitors. Die Grafik-Engine von Patrizier II Gold wartet dort nicht, der Schalter ändert darin nichts.
-- `TextureCache=128`: die Grafik-Engine darf bis zu 128 MB entpackte Bilder behalten (das Spiel erlaubt 48 MB, die
+- `TextureCache=256`: die Grafik-Engine darf bis zu 256 MB entpackte Bilder behalten (das Spiel erlaubt 48 MB, die
   Steam-Fassung nur 16 MB). Weniger Ruckeln, weil dieselben Bilder nicht immer wieder entpackt werden.
 - Vollbild: die Größe muss in `DDrawCompat.ini` unter `SupportedResolutions` stehen
   ([Optionen](https://github.com/narzoul/DDrawCompat/wiki/Configuration)).
@@ -191,7 +191,7 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 - Neuer Schalter `[display] VBlankWait` (0 = ab Werk): in der Steam-Fassung wartete die Grafik-Engine vor jedem
   Bild auf den Bildwechsel des Monitors (bis 8 ms bei 120 Hz). Patrizier II Gold wartet dort nicht, hier ändert
   sich nichts; der Schalter ist nur mit dabei, weil beide Fassungen dieselbe Mod benutzen.
-- Neuer Schalter `[display] TextureCache` (MB, ab Werk 128, 0 = Grenze des Spiels): die Grafik-Engine behielt nur
+- Neuer Schalter `[display] TextureCache` (MB, ab Werk 256, 0 = Grenze des Spiels): die Grafik-Engine behielt nur
   48 MB entpackte Bilder (die Steam-Fassung nur 16 MB, sie liest TextureCacheSize aus gl.cfg nicht) und entpackte
   dieselben Bilder immer wieder - der Hauptgrund für Ruckeln in Städten und beim Öffnen von Fenstern wie der Werft.
 - Fehlerbehebung: eine Karacke im Bau hieß in der Seitenleiste der Werft (das Schiff, das gerade gebaut wird) "Holk".
