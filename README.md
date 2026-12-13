@@ -195,6 +195,9 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 - Fehlerbehebung: mit AutoSaves=1 blieb der Forschungsstand bei „AUTO“, wenn die Autospeicherungen weiterrückten
   (AUTO -> AUTO 2 ...): wer eine ältere Autospeicherung lud, begann die Forschung leer, und das nächste Speichern
   behielt sie leer. Der Stand rückt jetzt mit seiner Autospeicherung mit.
+- Fehlerkorrektur (Originalspiel): die Ladung mehrerer Eurer Schiffe zusammengezählt (Schiffsauswahl im
+  Handelsrouten- und Schiffsfenster) ließ das Spiel abstürzen, wenn alle zusammen weniger als ein Fass einer Ware
+  hatten (ein Rest von 1-199 Einheiten). So ein Rest zählt für den Durchschnittspreis jetzt als ein Fass.
 
 **2026.12.22**
 - Neuer Schalter `[display] VBlankWait` (0 = ab Werk): in der Steam-Fassung wartete die Grafik-Engine vor jedem
