@@ -202,6 +202,11 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
   Nach dem Entfernen eines Holks galt ein Konvoi aus Kraiern weiter als zu groß für den Fluss, und seine
   Handelsroute nach Köln fuhr nie los. Eure Konvois werden jetzt vor jeder Routen-Entscheidung aus den Schiffen
   neu gezählt, die wirklich darin sind.
+- Versorgungsrouten: ein Überschuss, den eine Stadt selbst an einer Ware erzeugt, wird nicht mehr gegen das
+  gerechnet, was Eure Betriebe dort davon verbrauchen. Der Überschuss geht auf den Markt, nicht in Euer Kontor,
+  also brachte die Route zu wenig und die Betriebe mussten bei der Stadt kaufen (Stettin: die Stadt erzeugt
+  0,9 Last Holz am Tag mehr, als sie braucht, Eure Betriebe brauchen 2,1 - die Route rechnete mit 1,1). Der
+  Verbrauch Eurer Betriebe bekommt jetzt die volle Fahrtzeit und ReserveDays.
 
 **2026.12.22**
 - Neuer Schalter `[display] VBlankWait` (0 = ab Werk): in der Steam-Fassung wartete die Grafik-Engine vor jedem
