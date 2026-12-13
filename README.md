@@ -187,6 +187,11 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 
 ## Änderungen
 
+**2026.12.23**
+- Fehlerbehebung: das erforschte Lager (Lagerhaltung) zählte für Diebe wie mehr als zwei Lagerhäuser: ein Einbruch,
+  den ein Konkurrent gegen Euer Kontor in Auftrag gibt, gelang in etwa 40 % der Fälle (ein Kontor ohne Lagerhaus
+  ist im Spiel meist sicher). Diebe sehen das Lager jetzt ohne die Forschung.
+
 **2026.12.22**
 - Neuer Schalter `[display] VBlankWait` (0 = ab Werk): in der Steam-Fassung wartete die Grafik-Engine vor jedem
   Bild auf den Bildwechsel des Monitors (bis 8 ms bei 120 Hz). Patrizier II Gold wartet dort nicht, hier ändert
