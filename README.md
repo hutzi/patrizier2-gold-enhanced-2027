@@ -144,10 +144,11 @@ Briefe und Zahlen
 - **JoinLaunches** (aus) - ein Brief für alle Stapelläufe eines Tages.
 - **WeekSummary** - der Wochenbrief der Kosten endet mit Ausgaben, Einnahmen und Saldo.
 - **ThousandsSep** - Tausenderpunkte in der Bilanz und im Wochenbrief der Kosten.
-- **Overview** - vier Knöpfe unter den Knöpfen des Seitenfelds: was jedes Eurer Kontore lagert (Platz, wie voll,
+- **Overview** - fünf Knöpfe unter den Knöpfen des Seitenfelds: was jedes Eurer Kontore lagert (Platz, wie voll,
   größte Posten), die Wohnhäuser jeder Kontorstadt (Fachwerk, Giebel, Kaufmann: wie viele, wie voll, im Bau, wie
   zufrieden jede Schicht ist) und Eure Betriebe (Arbeiter, fehlende Ware, Ereignisse wie Belagerung oder Pest).
-  Dazu die Waren der ganzen Hanse (erzeugt, verbraucht, Bilanz, wie lange die Märkte reichen). Filter und Suche.
+  Dazu die Waren der ganzen Hanse (erzeugt, verbraucht, Bilanz, wie lange die Märkte reichen) und Eure verwalteten
+  Routen (wie voll der Tagesplan jeden Konvoi macht, Ladung jetzt, Rundreise, was nicht stimmt). Filter und Suche.
 
 Steuerung und Start
 - **Display** - Bildschirmgröße und Fenstermodus, siehe oben.
@@ -207,6 +208,13 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
   also brachte die Route zu wenig und die Betriebe mussten bei der Stadt kaufen (Stettin: die Stadt erzeugt
   0,9 Last Holz am Tag mehr, als sie braucht, Eure Betriebe brauchen 2,1 - die Route rechnete mit 1,1). Der
   Verbrauch Eurer Betriebe bekommt jetzt die volle Fahrtzeit und ReserveDays.
+- Neu: ein fünfter Overview-Knopf (eine Kogge) listet Eure verwalteten Routen: Städte, Schiffe, Laderaum, die
+  festen Mengen des Tagesplans in Fass und als Anteil am Laderaum des Konvois, seine Ladung an Bord jetzt, die
+  Rundreise und die Lage (auf See / im Hafen, oder was nicht stimmt: zu voll - Schiffe dazu, Rundreise noch nicht
+  gemessen, keine feste Menge, kein Kontor am Ziel, ein Schiff mit dem Präfix, das keine Route über zwei Städte
+  fährt). Filter: nur ab 80 % oder mit Problem. Man muss die Konvois nicht mehr einzeln anklicken.
+- Fehlerbehebung: report.txt gab jedem Konvoi den doppelten Laderaum, „MORE THAN THE CONVOY CAN CARRY“ kam also erst
+  bei doppelter Last.
 
 **2026.12.22**
 - Neuer Schalter `[display] VBlankWait` (0 = ab Werk): in der Steam-Fassung wartete die Grafik-Engine vor jedem
