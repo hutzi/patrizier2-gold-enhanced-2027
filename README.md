@@ -39,6 +39,9 @@ und das Spiel verhält sich dort wie das Original. Im Spiel zeigen fünf kleine 
 Seitenfelds, dass die Mod läuft.
 
 Gar kein Protokoll (auch nicht in `%LOCALAPPDATA%\p3mod\p3mod.log`, siehe unten):
+- `Patrizier 2.exe` darf nicht in einem Kompatibilitätsmodus laufen: Rechtsklick > Eigenschaften > Kompatibilität,
+  dort alles abwählen (auch unter "Einstellungen für alle Benutzer ändern"). Mit Kompatibilitätsmodus gibt Windows
+  dem Spiel seine eigene `version.dll` statt der der Mod.
 - `version.dll` und `ddraw.dll` müssen im selben Ordner wie `Patrizier 2.exe` liegen, nicht in einem Unterordner
   wie `Patrizier II Gold\Patrizier II Gold\`.
 - Die Mod braucht die originale exe des Spiels. Eine von einem anderen Mod veränderte oder mitgebrachte exe (etwa
@@ -83,8 +86,8 @@ erklärt.
 
 ### Fenstermodus
 
-- `[display] Window=1` - ein echtes Fenster (Alt+Tab ohne schwarzes Bild).
-- `WindowFrame` - `1` mit Titelleiste, `0` rahmenlos auf dem ganzen Monitor.
+- `[display] Window=1` (Vorgabe) - ein echtes Fenster (Alt+Tab ohne schwarzes Bild); `0` = das eigene Vollbild des Spiels.
+- `WindowFrame` - `0` (Vorgabe) rahmenlos auf dem ganzen Monitor, sieht aus wie Vollbild; `1` mit Titelleiste.
 - `WindowScale` - `0` ganzer Faktor (am schärfsten), `fit` größter passender Faktor, oder eine Zahl wie `1.5`.
 - `WindowMouseLock` - hält die Maus im aktiven Fenster. `WindowX` / `WindowY` - Position, `-1` = mittig.
 
@@ -199,6 +202,12 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 "karacke"-Dateien unter `images`, `iso\lcr` und `Videos`. Spielstände bleiben ladbar.
 
 ## Änderungen
+
+**2026.12.24**
+- Der Fenstermodus ist jetzt Vorgabe: `Window=1`, `WindowFrame=0` - ein Fenster ohne Rahmen, das den ganzen
+  Monitor bedeckt und aussieht wie Vollbild. Die eigenen Fenster der Mod liefen im Vollbild des Spiels nicht
+  (sie flackerten und nahmen keine Klicks an). Beim Aktualisieren wird Eure p3mod.ini ersetzt, das gilt also auch
+  für Euch.
 
 **2026.12.23**
 - Fehlerbehebung: das erforschte Lager (Lagerhaltung) zählte für Diebe wie mehr als zwei Lagerhäuser. Im Spiel
