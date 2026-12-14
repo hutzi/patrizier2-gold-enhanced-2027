@@ -30,12 +30,24 @@ Version **2026.12.22**
 1. Ladet die Zip-Datei des [neuesten Release](https://github.com/hutzi/patrizier2-gold-enhanced-2027/releases/latest)
    herunter und entpackt sie.
 2. Öffnet den Ordner, in dem `Patrizier 2.exe` liegt.
-3. Kopiert alles aus dem Ordner `Patrizier II Gold` der Zip-Datei hinein (mit Unterordnern).
+3. Kopiert alles **aus** dem Ordner `Patrizier II Gold` der Zip-Datei hinein (mit Unterordnern) - nicht den Ordner
+   selbst: `version.dll` und `ddraw.dll` müssen im selben Ordner wie `Patrizier 2.exe` liegen.
 4. Startet das Spiel mit **`Patrizier starten.cmd`** (verhindert die Meldung "Bitte starten Sie P2Setup.exe").
 
 Nach dem ersten Start listet `p3mod\p3mod.log` jeden aktiven Teil; "NICHT" heißt, dieser Teil wurde ausgelassen
-und das Spiel verhält sich dort wie das Original. Fehlt das Protokoll, müssen `version.dll` und `ddraw.dll` neben
-`Patrizier 2.exe` liegen.
+und das Spiel verhält sich dort wie das Original. Im Spiel zeigen fünf kleine Bild-Knöpfe unter den Knöpfen des
+Seitenfelds, dass die Mod läuft.
+
+Gar kein Protokoll (auch nicht in `%LOCALAPPDATA%\p3mod\p3mod.log`, siehe unten):
+- `version.dll` und `ddraw.dll` müssen im selben Ordner wie `Patrizier 2.exe` liegen, nicht in einem Unterordner
+  wie `Patrizier II Gold\Patrizier II Gold\`.
+- Die Mod braucht die originale exe des Spiels. Eine von einem anderen Mod veränderte oder mitgebrachte exe (etwa
+  für die Auflösung) geht nicht - das Bild kann sich ändern (das ist DDrawCompat), die Mod bleibt aber draußen.
+  Das Protokoll meldet dann "ist keine Spiel-exe, die die Mod kennt".
+- Ein Virenscanner kann `version.dll` entfernt haben.
+
+Der Download für Steam Patrician III enthält dieselbe Mod; nur die Erklärungen in seinen Einstellungsdateien sind
+englisch. Das Protokoll sagt, welches Spiel es gefunden hat und aus welchem Download die Einstellungen stammen.
 
 | Datei | Was sie ist |
 |---|---|
@@ -220,6 +232,9 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
   der einen Stadt, ins Kontor entladen in der anderen; der Pfeil-Knopf wählt die Zielstadt) und verliert sie bei 0
   wieder. Waren mit einem eigenen Auftrag (kaufen, verkaufen, „max“) bleiben unberührt; mit Apply=0 wird kein
   Auftrag geändert. Der Plan wird sofort neu gemacht. Gemerkt nach dem Namen der Route in p3mod\routeplus.txt.
+- Protokoll: eine exe, die die Mod nicht kennt, wird jetzt immer gemeldet, egal wie sie heißt (vorher nur unter dem
+  Namen des Spiels), mit dem Hinweis, was zu tun ist. Beim Start steht außerdem, welches Spiel die Mod gefunden hat
+  und ob p3mod.ini und DDrawCompat.ini aus dem passenden Download stammen.
 - Fehlerbehebung: report.txt gab jedem Konvoi den doppelten Laderaum, „MORE THAN THE CONVOY CAN CARRY“ kam also erst
   bei doppelter Last.
 
