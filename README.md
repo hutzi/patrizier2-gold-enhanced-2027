@@ -205,9 +205,11 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 
 **2026.12.24**
 - Der Fenstermodus ist jetzt Vorgabe: `Window=1`, `WindowFrame=0` - ein Fenster ohne Rahmen, das den ganzen
-  Monitor bedeckt und aussieht wie Vollbild. Die eigenen Fenster der Mod liefen im Vollbild des Spiels nicht
-  (sie flackerten und nahmen keine Klicks an). Beim Aktualisieren wird Eure p3mod.ini ersetzt, das gilt also auch
-  für Euch.
+  Monitor bedeckt und aussieht wie Vollbild, mit Alt+Tab ohne schwarzes Bild. Beim Aktualisieren wird Eure
+  p3mod.ini ersetzt, das gilt also auch für Euch.
+- Fehlerbehebung: im Vollbild des Spiels (`Window=0`) blitzten die eigenen Fenster der Mod (Übersicht, Forschung,
+  Stadtgründung) beim Klick nur kurz auf: das nächste Bild des Spiels übermalte sie. Sie werden jetzt in jedes
+  Bild hineingezeichnet.
 
 **2026.12.23**
 - Fehlerbehebung: das erforschte Lager (Lagerhaltung) zählte für Diebe wie mehr als zwei Lagerhäuser. Im Spiel
