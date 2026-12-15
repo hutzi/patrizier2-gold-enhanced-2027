@@ -213,6 +213,9 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 - Fehlerbehebung: ein Extra wurde etwa die Hälfte der Zeit übersehen - welche der beiden Städte einer Route vorn
   stand, wechselte während der Fahrt. Die Reihenfolge steht jetzt fest, und eine Ware mit Aufträgen nimmt ihr
   Extra, egal auf welcher Seite es gesetzt wurde.
+- Fehlerbehebung: TripTime maß die erste Rundreise nach dem Laden ab dem Moment des Ladens, obwohl das Schiff schon
+  unterwegs war - sie kam viel zu kurz heraus (Oslo: 4,5 statt 9,5 Tage), und damit auch der Routenplan direkt nach
+  dem Laden (Übersicht: etwa die halbe Ladung). Die erste Rundreise beginnt jetzt beim nächsten Halt des Schiffs.
 
 **2026.12.25**
 - Übersicht, Routen: jede Route beginnt mit Eurem Knotenpunkt - von ihren beiden Städten die mit mehr Euren Routen
