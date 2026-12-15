@@ -203,6 +203,13 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 
 ## Änderungen
 
+**2026.12.25**
+- Übersicht, Routen: „Geplant“ zählt jede Fahrtrichtung für sich - der Laderaum ist nach dem Entladen wieder frei,
+  beide Richtungen zusammengezählt sahen also zu voll aus. Jetzt zählen auch Eure eigenen festen Ladungen auf der
+  Route mit (sie teilen sich den Laderaum mit dem Plan); ein `+` heißt, es gibt dazu „max“-Aufträge, die den
+  restlichen Platz füllen. Gezeigt wird die vollere Richtung. Ebenso in report.txt (eine Zeile je Richtung).
+- Neue Lage „an Bord fast voll“: der Konvoi hat gerade 90 % oder mehr geladen (etwa Holz und Ziegel mit „max“).
+
 **2026.12.24**
 - Der Fenstermodus ist jetzt Vorgabe: `Window=1`, `WindowFrame=0` - ein Fenster ohne Rahmen, das den ganzen
   Monitor bedeckt und aussieht wie Vollbild, mit Alt+Tab ohne schwarzes Bild. Beim Aktualisieren wird Eure
