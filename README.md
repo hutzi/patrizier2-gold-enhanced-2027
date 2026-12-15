@@ -207,7 +207,12 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 - Fehlerbehebung: ein Extra auf der Routen-Seite der Übersicht und die Sperrmenge des Verwalters im Zielkontor
   wurden zusammengezählt - mit Pech +100 und einer Sperrmenge von 100 hielt die Route 200 mehr als der Bedarf der
   Stadt und brachte viel zu viel (was nicht mehr hineinpasste, blieb an Bord). Beides ist jetzt dasselbe Polster:
-  das größere gilt.
+  das größere gilt. Im Zielkontor liegt also der Bedarf der Stadt plus Eure Sperrmenge (Pech 100: Bedarf + 100).
+- Fehlerbehebung: lag weniger im Kontor als die Sperrmenge, wurde die Lücke bis zur Sperrmenge nicht gebracht
+  (28 Pech, Sperrmenge 100: nur die 9 für die Stadt wurden geladen, jetzt 81).
+- Fehlerbehebung: ein Extra wurde etwa die Hälfte der Zeit übersehen - welche der beiden Städte einer Route vorn
+  stand, wechselte während der Fahrt. Die Reihenfolge steht jetzt fest, und eine Ware mit Aufträgen nimmt ihr
+  Extra, egal auf welcher Seite es gesetzt wurde.
 
 **2026.12.25**
 - Übersicht, Routen: jede Route beginnt mit Eurem Knotenpunkt - von ihren beiden Städten die mit mehr Euren Routen
