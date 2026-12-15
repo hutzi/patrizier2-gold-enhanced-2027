@@ -213,6 +213,9 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
   über mehrere Fahrten zusammen und verdrängt die anderen Waren nicht mehr. Eine Ware belegt dabei nur so viel
   Platz, wie Euer Kontor am Ladeort von ihr hat - was dort fehlt (am Anfang einer Partie: viel), überlässt seinen
   Platz den Polstern. report.txt nennt, wie viel eines Polsters eine Fahrt bringt.
+- Übersicht, Routen-Seite: ein Knopf „alle“ neben dem Extra jeder Ware gibt es an jede verwaltete Route weiter, in
+  dieselbe Richtung (vom Knoten weg oder zu ihm) - Pech +100 und Ziegel +200 einmal für alle Städte. Eine Ware, die
+  auf einer Route in die andere Richtung geht oder dort eigene Aufträge hat, bleibt unberührt.
 - Fehlerbehebung: lag weniger im Kontor als die Sperrmenge, wurde die Lücke bis zur Sperrmenge nicht gebracht
   (28 Pech, Sperrmenge 100: nur die 9 für die Stadt wurden geladen, jetzt 81).
 - Fehlerbehebung: ein Extra wurde etwa die Hälfte der Zeit übersehen - welche der beiden Städte einer Route vorn
