@@ -204,8 +204,9 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 ## Änderungen
 
 **2026.12.25**
-- Übersicht, Routen: der Plan steht jetzt für jede Fahrtrichtung einzeln da - „Plan ▶“ von der ersten Stadt zur
-  zweiten, „Plan ◀“ zurück -, denn der Laderaum ist nach dem Entladen wieder frei (vorher wurden beide Richtungen
+- Übersicht, Routen: jede Route beginnt mit Eurem Knotenpunkt - von ihren beiden Städten die mit mehr Euren Routen
+  („Lübeck → Oslo“) -, und die Liste ist danach gruppiert, der größte Knoten zuerst. Der Plan steht für jede
+  Fahrtrichtung einzeln da - „Plan hin“ vom Knoten weg, „Plan zurück“ zu ihm -, denn der Laderaum ist nach dem Entladen wieder frei (vorher wurden beide Richtungen
   zusammengezählt und Eure eigenen Aufträge fehlten: 43 % geplant, während die Schiffe zu 92 % voll zurückkamen).
   Jede Richtung zählt die Mengen des Routen-Verwalters und Eure eigenen Ladungen: eine feste Menge, wie sie ist,
   „max“ aus dem Kontor als das, was Eure Betriebe dort in einer Rundreise mehr erzeugen als verbrauchen (Holz,
