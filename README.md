@@ -203,6 +203,12 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 
 ## Änderungen
 
+**2026.12.26**
+- Fehlerbehebung: ein Extra auf der Routen-Seite der Übersicht und die Sperrmenge des Verwalters im Zielkontor
+  wurden zusammengezählt - mit Pech +100 und einer Sperrmenge von 100 hielt die Route 200 mehr als der Bedarf der
+  Stadt und brachte viel zu viel (was nicht mehr hineinpasste, blieb an Bord). Beides ist jetzt dasselbe Polster:
+  das größere gilt.
+
 **2026.12.25**
 - Übersicht, Routen: jede Route beginnt mit Eurem Knotenpunkt - von ihren beiden Städten die mit mehr Euren Routen
   („Lübeck → Oslo“) -, und die Liste ist danach gruppiert, der größte Knoten zuerst. Der Plan steht für jede
