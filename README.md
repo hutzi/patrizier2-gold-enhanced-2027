@@ -207,7 +207,8 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 - Fehlerbehebung: Übersicht, Routenliste - „Plan hin“ / „Plan zurück“ zählten die vollen Aufträge, auch von Waren,
   die Euer Ladekontor gar nicht hat. Ziegel und Holz zählen in Last (200 Ziegel = 2.000 Fass), und jedes Polster
   wurde mit dem ganzen Restplatz gezählt - fast jede Route stand bei 200-360 % und „Schiffe dazu“. Eine Ware zählt
-  jetzt nur so weit, wie das Ladekontor sie hergibt, ein Polster nur so weit, wie es im Zielkontor noch fehlt.
+  jetzt nur so weit, wie das Ladekontor sie hergibt, ein Polster nur so weit, wie es im Zielkontor noch fehlt. In
+  Klammern: was der Plan laden würde, wenn Eure Kontore alles hätten („820 (2832)  24 %“) - dann lohnen mehr Schiffe.
 - Forschung: Buchhaltung -2 % Löhne je Stufe (-10 % auf Stufe 5, vorher -15 %), Kaufmannslehre 1 % je Stufe (5 % auf
   Stufe 5, vorher 10 %).
 - Neue Forschung „Bauhütte“ (Wirtschaft): je Stufe +20 % Bautrupps in jeder Stadt, auf Stufe 5 doppelt so viele -
