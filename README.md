@@ -204,6 +204,8 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 ## Änderungen
 
 **2026.12.26**
+- Fehlerbehebung: Forschungsfenster - längere Beschreibungen wurden nach drei Zeilen abgeschnitten. Das Pergament
+  ist jetzt höher; jeder Text passt in beiden Sprachen.
 - Fehlerbehebung: Übersicht, Routenliste - „Plan hin“ / „Plan zurück“ zählten die vollen Aufträge, auch von Waren,
   die Euer Ladekontor gar nicht hat. Ziegel und Holz zählen in Last (200 Ziegel = 2.000 Fass), und jedes Polster
   wurde mit dem ganzen Restplatz gezählt - fast jede Route stand bei 200-360 % und „Schiffe dazu“. Eine Ware zählt
