@@ -204,11 +204,14 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 ## Änderungen
 
 **2026.12.25**
-- Übersicht, Routen: „Geplant“ zählt jede Fahrtrichtung für sich - der Laderaum ist nach dem Entladen wieder frei,
-  beide Richtungen zusammengezählt sahen also zu voll aus. Jetzt zählen auch Eure eigenen festen Ladungen auf der
-  Route mit (sie teilen sich den Laderaum mit dem Plan); ein `+` heißt, es gibt dazu „max“-Aufträge, die den
-  restlichen Platz füllen. Gezeigt wird die vollere Richtung. Ebenso in report.txt (eine Zeile je Richtung).
-- Neue Lage „an Bord fast voll“: der Konvoi hat gerade 90 % oder mehr geladen (etwa Holz und Ziegel mit „max“).
+- Übersicht, Routen: der Plan steht jetzt für jede Fahrtrichtung einzeln da - „Plan ▶“ von der ersten Stadt zur
+  zweiten, „Plan ◀“ zurück -, denn der Laderaum ist nach dem Entladen wieder frei (vorher wurden beide Richtungen
+  zusammengezählt und Eure eigenen Aufträge fehlten: 43 % geplant, während die Schiffe zu 92 % voll zurückkamen).
+  Jede Richtung zählt die Mengen des Routen-Verwalters und Eure eigenen Ladungen: eine feste Menge, wie sie ist,
+  „max“ aus dem Kontor als das, was Eure Betriebe dort in einer Rundreise mehr erzeugen als verbrauchen (Holz,
+  Ziegel ...). `+` = ein „max“-Auftrag am Markt, der sich nicht vorhersagen lässt. Ebenso in report.txt, eine
+  Zeile je Richtung.
+- Neue Lage „an Bord fast voll“: der Konvoi hat gerade 90 % oder mehr geladen.
 
 **2026.12.24**
 - Der Fenstermodus ist jetzt Vorgabe: `Window=1`, `WindowFrame=0` - ein Fenster ohne Rahmen, das den ganzen
