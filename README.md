@@ -209,7 +209,7 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
   zusammengezählt und Eure eigenen Aufträge fehlten: 43 % geplant, während die Schiffe zu 92 % voll zurückkamen).
   Jede Richtung zählt die Mengen des Routen-Verwalters und Eure eigenen Ladungen: eine feste Menge, wie sie ist,
   „max“ aus dem Kontor als das, was Eure Betriebe dort in einer Rundreise mehr erzeugen als verbrauchen (Holz,
-  Ziegel ...). `+` = ein „max“-Auftrag am Markt, der sich nicht vorhersagen lässt. Ebenso in report.txt, eine
+  Ziegel ...; geteilt durch die Routen, die sie holen). `+` = ein „max“-Auftrag am Markt, der sich nicht vorhersagen lässt. Ebenso in report.txt, eine
   Zeile je Richtung.
 - Neue Lage „an Bord fast voll“: der Konvoi hat gerade 90 % oder mehr geladen.
 
