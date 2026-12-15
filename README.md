@@ -210,8 +210,9 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
   das größere gilt. Im Zielkontor liegt also der Bedarf der Stadt plus Eure Sperrmenge (Pech 100: Bedarf + 100).
 - Routenplan: zuerst, was die Städte brauchen, dann Eure Polster (Extra oder Sperrmenge) im Platz, der im Konvoi
   übrig bleibt - die kleinsten zuerst, die größten (Ziegel +200, Holz) nehmen den Rest. Ein großes Extra kommt so
-  über mehrere Fahrten zusammen und verdrängt die anderen Waren nicht mehr. report.txt nennt, wie viel eines
-  Polsters eine Fahrt bringt.
+  über mehrere Fahrten zusammen und verdrängt die anderen Waren nicht mehr. Eine Ware belegt dabei nur so viel
+  Platz, wie Euer Kontor am Ladeort von ihr hat - was dort fehlt (am Anfang einer Partie: viel), überlässt seinen
+  Platz den Polstern. report.txt nennt, wie viel eines Polsters eine Fahrt bringt.
 - Fehlerbehebung: lag weniger im Kontor als die Sperrmenge, wurde die Lücke bis zur Sperrmenge nicht gebracht
   (28 Pech, Sperrmenge 100: nur die 9 für die Stadt wurden geladen, jetzt 81).
 - Fehlerbehebung: ein Extra wurde etwa die Hälfte der Zeit übersehen - welche der beiden Städte einer Route vorn
