@@ -183,7 +183,7 @@ Fehler des Originalspiels
 
 ## Forschung
 
-Klickt eine Schule an, die Ihr gestiftet habt: 24 Forschungen in vier Gruppen, eine zur Zeit, mehr Schulen =
+Klickt eine Schule an, die Ihr gestiftet habt: 25 Forschungen in vier Gruppen, eine zur Zeit, mehr Schulen =
 schneller. Esc oder X schließt das Fenster. Mit `[mods] Research=1` müssen Karacken, Städte über 26, schnellere
 Waffenschmiede und Importe erst erforscht werden.
 
@@ -191,7 +191,7 @@ Waffenschmiede und Importe erst erforscht werden.
 |---|---|
 | Seefahrt | Geschützguss, Geschützdrill, Segelkunde, Manöver, Verstärkter Rumpf, Ballistik, Enterkampf, Ausguck |
 | Schiffbau | Werftwesen, Zimmerleute, Stauerei, Seemannschaft, Karackenbau |
-| Wirtschaft | Landwirtschaft, Rohstoffe, Handwerk, Buchhaltung, Baukunst, Lagerhaltung, Kaufmannslehre |
+| Wirtschaft | Landwirtschaft, Rohstoffe, Handwerk, Buchhaltung, Baukunst, Lagerhaltung, Kaufmannslehre, Bauhütte |
 | Hanse | Waffenschmiede, Stadtplanung, Hansetag, Zuwanderung |
 
 Der Stand eines Spielstands liegt in `p3mod\research\` - beim Umzug der Spielstände mitnehmen.
@@ -204,6 +204,8 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 ## Änderungen
 
 **2026.12.26**
+- Neue Forschung „Bauhütte“ (Wirtschaft): je Stufe +20 % Bautrupps in jeder Stadt, auf Stufe 5 doppelt so viele -
+  es entstehen mehr Gebäude zugleich. Die zusätzlichen Bauleute werden wie Arbeiter aus den Bettlern der Stadt angeworben.
 - Fehlerbehebung: ein Extra auf der Routen-Seite der Übersicht und die Sperrmenge des Verwalters im Zielkontor
   wurden zusammengezählt - mit Pech +100 und einer Sperrmenge von 100 hielt die Route 200 mehr als der Bedarf der
   Stadt und brachte viel zu viel (was nicht mehr hineinpasste, blieb an Bord). Beides ist jetzt dasselbe Polster:
