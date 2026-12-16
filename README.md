@@ -203,6 +203,11 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 
 ## Änderungen
 
+**2026.12.27**
+- Fehlerbehebung: auf der Seekarte ließ sich nur ein kleiner Teil einer Karacke anklicken. Das Spiel prüft den
+  Bildpunkt unter dem Mauszeiger mit der fest eingebauten Bildgröße seiner eigenen Schiffe (52 x 56); die Bilder der
+  Karacke sind 64 x 64, so sah es an der falschen Stelle nach. Jetzt lässt sich das ganze Schiff anklicken wie jedes andere.
+
 **2026.12.26**
 - Fehlerbehebung: Forschungsfenster - längere Beschreibungen wurden nach drei Zeilen abgeschnitten. Das Pergament
   ist jetzt höher; jeder Text passt in beiden Sprachen.
