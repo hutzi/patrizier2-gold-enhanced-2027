@@ -6,10 +6,10 @@
 > [patrician3-enhanced-2027](https://github.com/hutzi/patrician3-enhanced-2027)
 
 Mods & Fixes für **Patrizier II Gold** (deutsche CD-Version): moderne Bildschirmgrößen, ein echter Fenstermodus,
-Forschung in der Schule, ein fünfter Schiffstyp, bessere Handelsrouten und viele Fehlerkorrekturen. **Jede
+Forschung in der Schule, ein fünfter Schiffstyp, der Stecknitzkanal, bessere Handelsrouten und viele Fehlerkorrekturen. **Jede
 Änderung lässt sich abschalten** in `p3mod\p3mod.ini`.
 
-Version **2026.12.27**
+Version **2026.12.28**
 
 - Für **Patrizier II Gold** mit Add-On 1.1 (`Patrizier 2.exe` vom 06.01.2003).
 - Wirkt nur im Speicher: exe, Archive und Spielstände werden nie verändert, keine Datei des Spiels überschrieben.
@@ -23,6 +23,7 @@ Version **2026.12.27**
   <img src="docs/screens/6_wohnhaeuser.jpg" width="49%" alt="Übersicht: die Wohnhäuser Eurer Kontorstädte">
   <img src="docs/screens/7_betriebe.jpg" width="49%" alt="Übersicht: Eure Betriebe, rot wo eine Ware fehlt">
   <img src="docs/screens/8_hanse.jpg" width="49%" alt="Übersicht: die Waren der Hanse, was zuerst ausgeht">
+  <img src="docs/screens/9_kanal.jpg" width="49%" alt="Der Stecknitzkanal auf der Seekarte: zwei Schleusen und die Schleusenwärterhäuser">
 </p>
 
 ## Installation
@@ -142,6 +143,11 @@ Städte, Familie und Hanse
 - **NoRivalTowns** - andere Kaufleute gründen keine Städte mehr.
 - **AldermanEnvoy** - als Eldermann der Hanse verhandelt Ihr am Tor jeder Stadt mit dem Abgesandten des Landesfürsten
   (im Spiel: nur in der Heimatstadt oder als Bürgermeister der Stadt); die Belagerungswarnung sagt, wo er mit Euch verhandelt.
+- **TownUpgrade** (aus) - der Eldermann-Auftrag „Stadt zu neuem Glanz“ wählt eine Hansefaktorei, sonst ein
+  Hansekontor. Nach Eurem Erfolg hebt die Hanse sie eine Stufe (Faktorei zum Kontor, Kontor zur Hansestadt) und baut,
+  was ihr an Werft, Gildehaus und Badehaus fehlt.
+- **Canal** (aus) - der Stecknitzkanal zwischen Lübeck und der Elbe als großes Werk der Hanse, siehe
+  [Stecknitzkanal](#stecknitzkanal). `[canal]`.
 - **BuyRivals** (aus) - Betriebe und Häuser eines Konkurrenten bekommen den Hammer über ihrem Fenster: der Konkurrent
   nennt seinen Preis, Ihr kauft oder brecht ab. Preis: `[rivalbuy] Percent` der Baukosten (300). Ihr braucht ein Kontor
   in der Stadt.
@@ -164,6 +170,9 @@ Briefe und Zahlen
   zufrieden jede Schicht ist) und Eure Betriebe (Arbeiter, fehlende Ware, Ereignisse wie Belagerung oder Pest).
   Dazu die Waren der ganzen Hanse (erzeugt, verbraucht, Bilanz, wie lange die Märkte reichen) und Eure verwalteten
   Routen (wie voll der Tagesplan jeden Konvoi macht, Ladung jetzt, Rundreise, was nicht stimmt). Filter und Suche.
+- **BuildingSites** (aus) - in der Stadtansicht füllt ein Pergament das leere Schnitzholz unter dem Infokasten des
+  Seitenfelds: die Fachwerk-, Giebel- und Kaufmannshäuser der Stadt (wie viele, wie voll - orange ab 90 %, rot ab
+  97 % - und „+N“ im Bau) und jede Art Gebäude, die gerade gebaut wird, Eure eigenen markiert.
 
 Steuerung und Start
 - **Display** - Bildschirmgröße und Fenstermodus, siehe oben.
@@ -181,9 +190,18 @@ Fehler des Originalspiels
 - **FixMoneyOverflow** - keine negativen Werte über 2.147.483.647 Gold; Bargeld bis `[money] MaxCash`.
 - **FixFishCost** - die Kosten eines Walfang-Fischers werden nach dem Wert auf Fisch und Tran verteilt (Spiel: 60 / 40).
 
+Immer an (ohne Schalter):
+- Zahlen, die nicht passten: das Schiffsfeld zeigt Ladung ab 10.000 als „11k“ und den Namen eines Konvois ohne
+  „Konvoi“ davor; das Handelsfenster zeigt Bestände ab 100.000 als „677k“; das Betriebsfenster zeigt Arbeiter ab
+  1.000 als „4110 (max.)“ oder „4110/4890“ und Mengen ab 10.000 als „37.6k“; die Prozentzahlen der Wohnhäuser einer Stadt
+  laufen nicht mehr in ihre Beschriftung.
+- Die Expeditionskarte behält nach einem Klick nicht mehr die alte Markierung und die Spur des Mauszeigers.
+- Ein mit dem Kästchen von Messages abgeschaltetes Ereignisbild lässt den Bildschirm nicht mehr verpixelt zurück; im
+  Fenstermodus wird nach einem Video der ganze Bildschirm neu gezeichnet.
+
 ## Forschung
 
-Klickt eine Schule an, die Ihr gestiftet habt: 25 Forschungen in vier Gruppen, eine zur Zeit, mehr Schulen =
+Klickt eine Schule an, die Ihr gestiftet habt: 25 Forschungen in vier Gruppen (26 mit dem Kanal), eine zur Zeit, mehr Schulen =
 schneller. Esc oder X schließt das Fenster. Mit `[mods] Research=1` müssen Karacken, Städte über 26, schnellere
 Waffenschmiede und Importe erst erforscht werden.
 
@@ -192,9 +210,33 @@ Waffenschmiede und Importe erst erforscht werden.
 | Seefahrt | Geschützguss, Geschützdrill, Segelkunde, Manöver, Verstärkter Rumpf, Ballistik, Enterkampf, Ausguck |
 | Schiffbau | Werftwesen, Zimmerleute, Stauerei, Seemannschaft, Karackenbau |
 | Wirtschaft | Landwirtschaft, Rohstoffe, Handwerk, Buchhaltung, Baukunst, Lagerhaltung, Kaufmannslehre, Bauhütte |
-| Hanse | Waffenschmiede, Stadtplanung, Hansetag, Zuwanderung |
+| Hanse | Waffenschmiede, Stadtplanung, Hansetag, Zuwanderung, Wasserbaukunst (mit `Canal=1`) |
 
 Der Stand eines Spielstands liegt in `p3mod\research\` - beim Umzug der Spielstände mitnehmen.
+
+## Stecknitzkanal
+
+`[mods] Canal=1` (ab Werk aus). Der Kanal, den Lübeck und Hamburg von 1390 bis 1398 gruben, als großes Werk der
+Hanse: Schiffe fahren von der Ostsee in die Nordsee, ohne den weiten Weg um Jütland.
+
+<p align="center">
+  <img src="docs/screens/kanal_forschung.jpg" width="49%" alt="Die Forschung Wasserbaukunst im Reiter Hanse">
+  <img src="docs/screens/kanal_schleusen.jpg" width="49%" alt="Das Fenster des Schleusenwärters: Eure Schiffe durch den Kanal oder um Jütland">
+  <img src="docs/screens/kanal_bau.jpg" width="98%" alt="Der Auftrag der Hanse und die Baustelle: Arbeitstage und Baustoffe">
+</p>
+
+1. **Forschung** - „Wasserbaukunst“ im Reiter Hanse, 5 Stufen. Mit `Canal=0` wird sie nicht gezeigt.
+2. **Auftrag** - ab Stufe 1 bietet Euch die Hanse den Bau an (ein Brief). Der Verlauf ist auf der Seekarte
+   abgesteckt; ein Klick auf eine Baustelle öffnet den Auftrag.
+3. **Bau** - 180 Arbeitstage. Jeden Arbeitstag holt sich die Baustelle 15 Last Ziegel, 10 Last Holz, 5 Fass
+   Eisenwaren und 5 Fass Pech aus Eurem Kontor in Lübeck (insgesamt 2.700 / 1.800 / 900 / 900). Fehlt eine Ware, ruht
+   die Arbeit an diesem Tag, und ein Brief sagt es Euch. Die Hanse zahlt die Löhne. Der Kanal wächst auf der Seekarte
+   von der Elbe nach Lübeck; sein Fenster zeigt die Tage, was von jeder Ware geliefert ist und was das Kontor hat.
+4. **Offen** - jedes Schiff, auch die der anderen Kaufleute, nimmt den Kanal, wenn er der kürzere Weg ist: Lübeck -
+   Hamburg wird etwa 13-mal kürzer. Im Kanal fahren Schiffe mit 25 % ihrer Fahrt (`[canal] SpeedPercent`); jede
+   weitere Forschungsstufe gibt ein Viertel davon dazu, bis 50 % auf Stufe 5.
+5. **Schleusenwärter** - ein Klick auf eines der beiden Schleusenwärterhäuser entscheidet für Eure Schiffe: „Durch den
+   Kanal“ oder „Um Jütland herum“. Das gilt für jeden neuen Kurs; Schiffe auf See behalten ihren Weg.
 
 ## Entfernen
 
@@ -202,6 +244,20 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 "karacke"-Dateien unter `images`, `iso\lcr` und `Videos`. Spielstände bleiben ladbar.
 
 ## Änderungen
+
+**2026.12.28**
+- Neu: der Stecknitzkanal (`Canal`, aus) - Forschung Wasserbaukunst, der Auftrag der Hanse, 180 Arbeitstage mit
+  Baustoffen aus Eurem Kontor in Lübeck, danach ein kurzer Weg von der Ostsee in die Nordsee. Siehe
+  [Stecknitzkanal](#stecknitzkanal).
+- Neu: TownUpgrade (aus) - der Eldermann-Auftrag hebt eine Hansefaktorei oder ein Hansekontor eine Stufe, mit der
+  fehlenden Werft, dem Gildehaus und dem Badehaus.
+- Neu: BuildingSites (aus) - ein Pergament im leeren Holz des Seitenfelds zeigt die Wohnhäuser der Stadt (Anzahl, wie
+  voll, im Bau) und was gerade gebaut wird.
+- Fehlerbehebung (Originalspiel): abgeschnittene Zahlen im Schiffsfeld, im Handelsfenster, im Betriebsfenster und bei
+  den Wohnhäusern einer Stadt, dazu „Konvoi“ vor jedem Konvoinamen - große Zahlen lauten jetzt „11k“, „677k“, „37.6k“.
+- Fehlerbehebung (Originalspiel): die Expeditionskarte behielt alte Markierungen und die Spur des Mauszeigers.
+- Fehlerbehebung: ein mit dem Kästchen von Messages abgeschaltetes Ereignisbild ließ den Bildschirm verpixelt zurück;
+  im Fenstermodus wird nach einem Video der ganze Bildschirm neu gezeichnet.
 
 **2026.12.27**
 - Fehlerbehebung: auf der Seekarte ließ sich nur ein kleiner Teil einer Karacke anklicken. Das Spiel prüft den
