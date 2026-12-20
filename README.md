@@ -24,6 +24,7 @@ Version **2026.12.28**
   <img src="docs/screens/7_betriebe.jpg" width="49%" alt="Übersicht: Eure Betriebe, rot wo eine Ware fehlt">
   <img src="docs/screens/8_hanse.jpg" width="49%" alt="Übersicht: die Waren der Hanse, was zuerst ausgeht">
   <img src="docs/screens/9_kanal.jpg" width="49%" alt="Der Stecknitzkanal auf der Seekarte: zwei Schleusen und die Schleusenwärterhäuser">
+  <img src="docs/screens/10_baustellen.jpg" width="49%" alt="BuildingSites: die Wohnhäuser der Stadt und was gerade gebaut wird, im Seitenfeld">
 </p>
 
 ## Installation
