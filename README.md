@@ -10,7 +10,7 @@ Forschung in der Schule, ein fünfter Schiffstyp, der Stecknitzkanal, Stadtwerke
 Piratenflotten, bessere Handelsrouten und viele Fehlerkorrekturen. **Jede Änderung lässt sich abschalten** in
 `p3mod\p3mod.ini`.
 
-Version **2026.12.32**
+Version **2026.12.33**
 
 - Für **Patrizier II Gold** mit Add-On 1.1 (`Patrizier 2.exe` vom 06.01.2003).
 - Wirkt nur im Speicher: exe, Archive und Spielstände werden nie verändert, keine Datei des Spiels überschrieben.
@@ -164,7 +164,8 @@ Städte, Familie und Hanse
   was ihr an Werft, Gildehaus und Badehaus fehlt.
 - **Canal** - der Stecknitzkanal zwischen Lübeck und der Elbe als großes Werk der Hanse, siehe
   [Stecknitzkanal](#stecknitzkanal). Solange er offen ist, stehen Name, Banner und Warenbild von Lübeck auf der
-  Seekarte rechts unterhalb der Stadt, frei von den Schiffen im Kanal (`MoveLabels`). `[canal]`.
+  Seekarte rechts unterhalb der Stadt, frei von den Schiffen im Kanal (`MoveLabels`). Piraten werden nicht
+  durchgelassen: ihre Schiffe fahren außen herum (`NoPirates`). `[canal]`.
 - **BuyRivals** - Betriebe und Häuser eines Konkurrenten bekommen den Hammer über ihrem Fenster: der Konkurrent
   nennt seinen Preis, Ihr kauft oder brecht ab. Preis: `[rivalbuy] Percent` der Baukosten (300). Ihr braucht ein Kontor
   in der Stadt.
@@ -178,7 +179,9 @@ Städte, Familie und Hanse
 - **TownWorks** - große Werke, die Ihr in einer Stadt mit Kontor stiftet: Winterhafen, Wasserkunst, Lastadie und
   die Universität, siehe [Stadtwerke](#stadtwerke). `[works]`.
 - **YearlyFair** - einmal im Jahr hält eine Stadt der Hanse den großen Jahrmarkt, jedes Jahr eine andere: 14 Tage
-  lang verbraucht sie doppelt so viel von jeder Ware. Ein Brief kommt 30 Tage vorher. `[fair]`.
+  lang verbraucht sie doppelt so viel von jeder Ware (die Bürger mit ihren Gästen; die Betriebe verbrauchen wie
+  immer). Ein Brief kommt 30 Tage vorher. Solange der Jahrmarkt läuft, zählt der „Wochenverbrauch“ der Markthalle
+  die Gäste in der Spalte der Bürger mit und sagt das im Titel. `[fair]`.
 - **TownEvents** - einige Städte zugleich (1 bis 5) durchleben eine Produktionskrise (ihre Betriebe schaffen
   40-60 %) oder eine Blütezeit (140-160 %), 1 bis 12 Monate lang - die Betriebe der Stadt, Eure und die der
   Konkurrenz. Euer Verwalter schreibt, wenn es eine Stadt mit Eurem Kontor trifft; der Informant in der Schänke
@@ -329,6 +332,14 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 im Namen unter `images\module_stadtkarte` (auch in dessen `FogMaps`) und `iso\let`. Spielstände bleiben ladbar.
 
 ## Änderungen
+
+**2026.12.33**
+- Neu: solange in einer Stadt der Jahrmarkt läuft (YearlyFair), zählt der „Wochenverbrauch“ der Markthalle die
+  Gäste in der Spalte der Bürger mit und sagt das im Titel - bisher zeigte das Fenster die üblichen Zahlen, obwohl
+  der Markt doppelt so schnell leer wurde. Die Briefe zum Jahrmarkt sagen jetzt, wessen Verbrauch steigt: der der
+  Bürger mit ihren Gästen, nicht der der Betriebe.
+- Neu: Piraten werden nicht mehr durch den Stecknitzkanal gelassen - ihre Schiffe fahren außen herum (`NoPirates`
+  in `[canal]`).
 
 **2026.12.32**
 - Neu: als Eldermann der Hanse (AldermanEnvoy) ist der Knopf „Geschenke“ am Tor einer Stadt, in der Ihr nicht
