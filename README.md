@@ -6,10 +6,11 @@
 > [patrician3-enhanced-2027](https://github.com/hutzi/patrician3-enhanced-2027)
 
 Mods & Fixes für **Patrizier II Gold** (deutsche CD-Version): moderne Bildschirmgrößen, ein echter Fenstermodus,
-Forschung in der Schule, ein fünfter Schiffstyp, der Stecknitzkanal, bessere Handelsrouten und viele Fehlerkorrekturen. **Jede
-Änderung lässt sich abschalten** in `p3mod\p3mod.ini`.
+Forschung in der Schule, ein fünfter Schiffstyp, der Stecknitzkanal, Stadtwerke mit Lastadie und Universität, wachsende
+Piratenflotten, bessere Handelsrouten und viele Fehlerkorrekturen. **Jede Änderung lässt sich abschalten** in
+`p3mod\p3mod.ini`.
 
-Version **2026.12.28**
+Version **2026.12.29**
 
 - Für **Patrizier II Gold** mit Add-On 1.1 (`Patrizier 2.exe` vom 06.01.2003).
 - Wirkt nur im Speicher: exe, Archive und Spielstände werden nie verändert, keine Datei des Spiels überschrieben.
@@ -25,6 +26,8 @@ Version **2026.12.28**
   <img src="docs/screens/8_hanse.jpg" width="49%" alt="Übersicht: die Waren der Hanse, was zuerst ausgeht">
   <img src="docs/screens/9_kanal.jpg" width="49%" alt="Der Stecknitzkanal auf der Seekarte: zwei Schleusen und die Schleusenwärterhäuser">
   <img src="docs/screens/10_baustellen.jpg" width="49%" alt="BuildingSites: die Wohnhäuser der Stadt und was gerade gebaut wird, im Seitenfeld">
+  <img src="docs/screens/11_stadtwerke.jpg" width="49%" alt="Stadtwerke: Winterhafen, Wasserkunst, Lastadie und Universität">
+  <img src="docs/screens/12_universitaet.jpg" width="49%" alt="Die Studienaufträge der Universität im Forschungsfenster">
 </p>
 
 ## Installation
@@ -62,6 +65,7 @@ englisch. Das Protokoll sagt, welches Spiel es gefunden hat und aus welchem Down
 | `Patrizier starten.cmd` | startet das Spiel mit `/norescheck` |
 | `p3mod\p3mod.ini` | alle Einstellungen der Mod |
 | `p3mod\karacke\...`, `images\...`, `iso\lcr\...`, `Videos\Karacke.sks` | Bilder und Video der Karacke |
+| `images\module_stadtkarte\_X_...`, `iso\let\_X_...` | Bilder der Lastadie und der Universität |
 
 Ist der Spielordner nicht beschreibbar, schreibt die Mod ihre Dateien nach `%LOCALAPPDATA%\p3mod\`.
 
@@ -97,7 +101,7 @@ Beispiel für 5120x2160: `Width=2560`, `Height=1080`, `Window=1`, `WindowFrame=0
 
 ## Was die Mod ändert
 
-(aus) = ab Werk ausgeschaltet.
+Jeder Teil ist ab Werk eingeschaltet; setzt seine Zeile in `[mods]` auf `0`, um ihn abzuschalten.
 
 Bauen
 - **NoAutoStreets** - keine automatischen Straßen beim Setzen von Gebäuden.
@@ -107,8 +111,17 @@ Bauen
 Schiffe und See
 - **Pirates** - Piraten greifen keine stärkeren Ziele mehr an. `[pirates] MaxTargetStrength`.
 - **Karacke** - die Karacke, ein fünfter Schiffstyp nach dem Holk (800-1000 Last, eigene Grafik). `[karacke]`.
-- **AutoNames** (aus) - neue Schiffe werden ohne Namensfenster getauft.
-- **PirateBands** (aus) - Zahl der Piratenbanden, `[pirates] Bands` (0-5).
+- **AutoNames** - neue Schiffe werden ohne Namensfenster getauft.
+- **PirateBands** - Zahl der Piratenbanden, `[pirates] Bands` (0-5).
+- **PirateGrowth** - eine Piratenflotte, die 30 Tage kein Schiff verliert, bekommt eines dazu, bis 8 (das Spiel:
+  höchstens 3). `[pirates] GrowDays`, `GrowMax`.
+- **PirateRaids** - Piratenflotten ab 4 Schiffen greifen Städte an, jede Stadt, nahe öfter (das Spiel: nur die
+  ersten 16). Euer Kontor warnt Euch per Brief, wenn eine Flotte Kurs auf seine Stadt nimmt. `[pirates] RaidShips`.
+- **PirateLord** - eine Flotte in voller Größe bekommt einen Anführer mit Namen; die Hanse zahlt Kopfgeld für jedes
+  seiner Schiffe, das Ihr schlagt, und die überfallenen Städte danken es Euch. Braucht PirateGrowth.
+  `[pirates] Bounty`.
+- **PiratePlunder** - Piraten, die in eine Stadt eindringen, nehmen alle Waren ihres Marktes und die Stadtkasse mit;
+  die Kontore bleiben verschont. `[pirates] PlunderPct`.
 - **Captains** - in jeder Kneipe wartet ein Kapitän auf Euch.
 - **SeaMap** - alle fremden Schiffe in Sichtweite werden gezeigt; Rechtsklick greift an.
 - **HarbourShips** - Stadtbanner zählen bis 99 Schiffe (vorher 9).
@@ -122,7 +135,7 @@ Handelsrouten
   die "reparieren" haben, nur dort.
 - **RepairDetour** - beschädigte Schiffe laufen einen Halt nur zur Reparatur an.
 - **IceKeepRoutes** - Eis bricht keine Handelsrouten mehr ab.
-- **FillShip / FillOffice** (aus) - "lade N" = bis N an Bord; "entlade N" = bis N im Kontor (Spiel: bei jedem
+- **FillShip / FillOffice** - "lade N" = bis N an Bord; "entlade N" = bis N im Kontor (Spiel: bei jedem
   Besuch N mehr).
 - **RouteManager** - für Schiffe namens `+...` ein täglicher Versorgungsplan in `p3mod\report.txt`; mit
   `[routes] Apply=1` werden Lade- und feste Entlademengen täglich neu gesetzt. Schiffsnamen nehmen nur Buchstaben, Ziffern,
@@ -130,13 +143,13 @@ Handelsrouten
 - **TripTime** - die Routenseite zeigt die Dauer einer Rundreise ("Route: 6,5 Tage").
 
 Städte, Familie und Hanse
-- **FeedThePoor** (aus) - eine großzügige Armenspeisung wirkt 30 Tage. `[church]`.
+- **FeedThePoor** - eine großzügige Armenspeisung wirkt 30 Tage. `[church]`.
 - **BuyFreeHint** - die Freikauf-Seite einer Belagerung bewertet Euer Gebot.
-- **SpouseSteward** (aus) - der Ehepartner führt das Heimatkontor, kein Lohn für den Verwalter.
-- **SpouseFeeding** (aus) - der Ehepartner wiederholt Eure Armenspeisung alle 30 Tage.
-- **DowryCarrack** (aus) - die Mitgift ist immer eine Karacke.
-- **SpouseStanding** (aus) - verheiratet: mehr Ansehen und Gewicht bei der Bürgermeisterwahl.
-- **SiegeWarning** (aus) - ein Brief, bevor der Landesfürst eine Stadt mit Eurem Kontor belagert.
+- **SpouseSteward** - der Ehepartner führt das Heimatkontor, kein Lohn für den Verwalter.
+- **SpouseFeeding** - der Ehepartner wiederholt Eure Armenspeisung alle 30 Tage.
+- **DowryCarrack** - die Mitgift ist immer eine Karacke.
+- **SpouseStanding** - verheiratet: mehr Ansehen und Gewicht bei der Bürgermeisterwahl.
+- **SiegeWarning** - ein Brief, bevor der Landesfürst eine Stadt mit Eurem Kontor belagert.
 - **CreditHint** - der Brief zum Warenkredit nennt die voraussichtliche Rückzahlung.
 - **TownLimit** - Städte lassen sich bis 40 gründen (vorher 26).
 - **TownWareFix** - eine neue Stadt bekommt die richtigen Betriebe.
@@ -144,26 +157,37 @@ Städte, Familie und Hanse
 - **NoRivalTowns** - andere Kaufleute gründen keine Städte mehr.
 - **AldermanEnvoy** - als Eldermann der Hanse verhandelt Ihr am Tor jeder Stadt mit dem Abgesandten des Landesfürsten
   (im Spiel: nur in der Heimatstadt oder als Bürgermeister der Stadt); die Belagerungswarnung sagt, wo er mit Euch verhandelt.
-- **TownUpgrade** (aus) - der Eldermann-Auftrag „Stadt zu neuem Glanz“ wählt eine Hansefaktorei, sonst ein
+- **TownUpgrade** - der Eldermann-Auftrag „Stadt zu neuem Glanz“ wählt eine Hansefaktorei, sonst ein
   Hansekontor. Nach Eurem Erfolg hebt die Hanse sie eine Stufe (Faktorei zum Kontor, Kontor zur Hansestadt) und baut,
   was ihr an Werft, Gildehaus und Badehaus fehlt.
-- **Canal** (aus) - der Stecknitzkanal zwischen Lübeck und der Elbe als großes Werk der Hanse, siehe
+- **Canal** - der Stecknitzkanal zwischen Lübeck und der Elbe als großes Werk der Hanse, siehe
   [Stecknitzkanal](#stecknitzkanal). `[canal]`.
-- **BuyRivals** (aus) - Betriebe und Häuser eines Konkurrenten bekommen den Hammer über ihrem Fenster: der Konkurrent
+- **BuyRivals** - Betriebe und Häuser eines Konkurrenten bekommen den Hammer über ihrem Fenster: der Konkurrent
   nennt seinen Preis, Ihr kauft oder brecht ab. Preis: `[rivalbuy] Percent` der Baukosten (300). Ihr braucht ein Kontor
   in der Stadt.
-- **AdminCopy** (aus) - zwei kleine runde Knöpfe am Ende jeder Warenzeile des Verwalters: das Fass gibt die Menge
+- **AdminCopy** - zwei kleine runde Knöpfe am Ende jeder Warenzeile des Verwalters: das Fass gibt die Menge
   dieser Zeile, die Münze ihren Preis an alle anderen Verwalter, die die Ware genauso handeln (verkaufen, einkaufen
   oder, bei der Menge, auch nicht handeln). Richtung und der jeweils andere Wert bleiben, wie sie sind.
 - **NoAccusations** - keine Anklagen aus heiterem Himmel.
 - **SameDayAuctions** - Eure Versteigerungen finden am selben Tag statt. `[auctions] StartHours`.
-- **AutoBid** (aus) - ein Kästchen im Versteigerungssaal bietet für Euch mit.
+- **AutoBid** - ein Kästchen im Versteigerungssaal bietet für Euch mit.
 - **Workers** - Betriebe stellen bis doppelt so schnell ein. `[workers] HireFactor`.
+- **TownWorks** - große Werke, die Ihr in einer Stadt mit Kontor stiftet: Winterhafen, Wasserkunst, Lastadie und
+  die Universität, siehe [Stadtwerke](#stadtwerke). `[works]`.
+- **YearlyFair** - einmal im Jahr hält eine Stadt der Hanse den großen Jahrmarkt, jedes Jahr eine andere: 14 Tage
+  lang verbraucht sie doppelt so viel von jeder Ware. Ein Brief kommt 30 Tage vorher. `[fair]`.
+- **RivalProgress** - die anderen Kaufleute lernen mit: alle zwei Jahre eine Stufe der See- und Gefechtsforschungen,
+  mehr Schiffe (Eure Flotte bremst sie nicht mehr), mehr davon bewaffnet und bemannt, später Karacken, und etwas
+  Gold für den, der dauerhaft klamm ist. `[rivals]`.
+- **SchoolUpkeep** - jede Schule, die Ihr gestiftet habt, kostet 2.000 Gold je Woche, abgerechnet mit den Löhnen.
+  `[school] Upkeep`.
+- **PrinceBricks** - der Abgesandte des Landesfürsten kauft am Stadttor immer auch Ziegel, zum üblichen Preis
+  seiner Ankäufe (rund 80 bis 100 je Last), zusätzlich zu den Waren, die das Spiel ihm jeden Monat aussucht.
 
 Briefe und Zahlen
 - **Messages** - Kästchen, um Briefarten und Ereignisbilder abzuschalten; `p3mod\letters.log`. `[messages] Hide`.
 - **JoinRichtfest** - ein Brief für alle Richtfeste eines Tages.
-- **JoinLaunches** (aus) - ein Brief für alle Stapelläufe eines Tages.
+- **JoinLaunches** - ein Brief für alle Stapelläufe eines Tages.
 - **WeekSummary** - der Wochenbrief der Kosten endet mit Ausgaben, Einnahmen und Saldo.
 - **ThousandsSep** - Tausenderpunkte in der Bilanz und im Wochenbrief der Kosten.
 - **Overview** - fünf Knöpfe unter den Knöpfen des Seitenfelds: was jedes Eurer Kontore lagert (Platz, wie voll,
@@ -171,13 +195,13 @@ Briefe und Zahlen
   zufrieden jede Schicht ist) und Eure Betriebe (Arbeiter, fehlende Ware, Ereignisse wie Belagerung oder Pest).
   Dazu die Waren der ganzen Hanse (erzeugt, verbraucht, Bilanz, wie lange die Märkte reichen) und Eure verwalteten
   Routen (wie voll der Tagesplan jeden Konvoi macht, Ladung jetzt, Rundreise, was nicht stimmt). Filter und Suche.
-- **BuildingSites** (aus) - in der Stadtansicht füllt ein Pergament das leere Schnitzholz unter dem Infokasten des
+- **BuildingSites** - in der Stadtansicht füllt ein Pergament das leere Schnitzholz unter dem Infokasten des
   Seitenfelds: die Fachwerk-, Giebel- und Kaufmannshäuser der Stadt (wie viele, wie voll - orange ab 90 %, rot ab
   97 % - und „+N“ im Bau) und jede Art Gebäude, die gerade gebaut wird, Eure eigenen markiert.
 
 Steuerung und Start
 - **Display** - Bildschirmgröße und Fenstermodus, siehe oben.
-- **WASD** (aus) - W, A, S, D bewegen die Ansicht wie die Pfeiltasten.
+- **WASD** - W, A, S, D bewegen die Ansicht wie die Pfeiltasten.
 - **NoIntro** - keine Start-Videos.
 - **AutoSaves** - die letzten drei Autospeicherungen bleiben erhalten. `[autosave] Slots`.
 
@@ -202,22 +226,70 @@ Immer an (ohne Schalter):
 
 ## Forschung
 
-Klickt eine Schule an, die Ihr gestiftet habt: 25 Forschungen in vier Gruppen (26 mit dem Kanal), eine zur Zeit, mehr Schulen =
+Klickt eine Schule an, die Ihr gestiftet habt: 30 Forschungen in vier Gruppen (31 mit dem Kanal), eine zur Zeit, mehr Schulen =
 schneller. Esc oder X schließt das Fenster. Mit `[mods] Research=1` müssen Karacken, Städte über 26, schnellere
 Waffenschmiede und Importe erst erforscht werden.
 
 | Gruppe | Forschungen |
 |---|---|
 | Seefahrt | Geschützguss, Geschützdrill, Segelkunde, Manöver, Verstärkter Rumpf, Ballistik, Enterkampf, Ausguck |
-| Schiffbau | Werftwesen, Zimmerleute, Stauerei, Seemannschaft, Karackenbau |
+| Schiffbau | Werftwesen, Zimmerleute, Stauerei, Seemannschaft, Karackenbau, Seeversicherung, Heuerbüro |
 | Wirtschaft | Landwirtschaft, Rohstoffe, Handwerk, Buchhaltung, Baukunst, Lagerhaltung, Kaufmannslehre, Bauhütte |
-| Hanse | Waffenschmiede, Stadtplanung, Hansetag, Zuwanderung, Wasserbaukunst (mit `Canal=1`) |
+| Hanse | Waffenschmiede, Stadtplanung, Hansetag, Zuwanderung, Festungsbau, Heilkunde, Brandwache, Wasserbaukunst (mit `Canal=1`) |
+
+Was die Forschungen höchstens bringen: Geschütze +25 % Schaden und 25 % kürzere Ladezeit, Segelkunde +15 % Fahrt,
+Zimmerleute 30 % weniger Werftzeit, Stauerei +25 % Laderaum, Buchhaltung 5 % weniger Lohn in Euren Betrieben,
+Heuerbüro 5 % weniger Heuer auf Euren Schiffen, die drei Ertragsforschungen je +5 %, Bauhütte +50 % Bautrupps,
+Zuwanderung +25 % Zuzug, Festungsbau +50 % Turmschaden, Heilkunde halbe Pestdauer, Brandwache 25 % weniger
+verbrannte Gebäude, Seeversicherung der halbe Wert eines verlorenen Schiffs. Die Ertragsforschungen brauchen
+`NoOverflow=1`.
 
 Der Stand eines Spielstands liegt in `p3mod\research\` - beim Umzug der Spielstände mitnehmen.
 
+## Stadtwerke
+
+`[mods] TownWorks=1`, braucht `Research=1`. Große Werke, die Ihr in einer Stadt mit Kontor stiftet: erst das Gold,
+dann Arbeitstage, die sich Baustoffe aus Eurem Kontor dort holen. Ein Tag ohne die Baustoffe ist kein Arbeitstag.
+Bestellt wird im Rathaus der Stadt - der Saal hat unten links den Knopf „Stadtwerke“.
+
+<p align="center">
+  <img src="docs/screens/13_gebaeude.jpg" width="49%" alt="Die Universität und die Lastadie, wie sie in einer Stadt stehen">
+</p>
+
+| Werk | Gold | Tage | Ein Arbeitstag braucht | Was es bringt |
+|---|---|---|---|---|
+| Winterhafen | 150.000 | 30 | 2 Last Holz, 2 Fass Eisenwaren, 2 Fass Pech | der Hafen friert nie mehr zu (nur dort angeboten, wo er zufrieren kann) |
+| Wasserkunst | 250.000 | 60 | 3 Last Ziegel, 2 Last Holz, 2 Fass Eisenwaren | eine Pest dauert halb so lang, ein Feuer erfasst halb so viele Gebäude |
+| Lastadie (große Werft) | 500.000 | 60 | 4 Last Holz, 2 Fass Eisenwaren, 2 Fass Pech | zwei Eurer Schiffe sind zugleich im Bau, Reparaturen Eurer Schiffe dauern 50 % kürzer |
+| Universität | 1.000.000 | 90 | 3 Last Ziegel, 2 Last Holz, 1 Fass Eisenwaren | Forschung 50 % schneller, dazu das unten Genannte |
+
+Lastadie und Universität brauchen eine Stadt mit 15.000 Einwohnern. Beide stehen auch im Baumenü der Stadt bei den
+städtischen Gebäuden: die Lastadie bestellt Ihr dort mit einem Klick, sie wird auf der Werft gebaut, die
+weiterarbeitet; für die Universität wählt Ihr dort den Bauplatz, 5 x 5 Felder freies Bauland. Beide haben eigene
+Bilder und werden mit Gerüst gebaut. Das Fenster der Werft nennt beide Schiffe im Bau und den Tag, an dem jedes
+fertig ist.
+
+Die Universität gibt es einmal im Spiel. Ihr Unterhalt ist der von 3 Schulen (mit `SchoolUpkeep`), und sie bringt:
+- **Studentenstadt** - ihre Stadt ist zufriedener (5 Punkte, alle Schichten) und bekommt 60 % mehr Zuwanderer.
+- **Lehrerseminar** - Eure eigenen Schulen bringen in jeder Stadt 45 % mehr Zuwanderer statt der 30 % des Spiels.
+- **Studienaufträge** - ein Klick auf die Universität öffnet den Reiter „Universität“ des Forschungsfensters. Für
+  500.000 Gold arbeiten die Gelehrten ein Jahr für Euch; es läuft nur ein Auftrag zur Zeit, und auf Wunsch wird er
+  jedes Jahr neu vergeben. Ein laufender Auftrag lässt sich beenden, um einen anderen zu vergeben - sein Gold ist
+  dann verloren.
+
+| Auftrag | Ein Jahr lang |
+|---|---|
+| Dreifelderwirtschaft | Höfe +10 % Ertrag |
+| Hüttenkunde | Rohstoffbetriebe +10 % Ertrag |
+| Zunftordnung | Handwerk +10 % Ertrag |
+| Pestärzte | keine Pest in Euren Kontorstädten |
+| Werber in der Fremde | 50 % mehr Zuwanderer in Euren Kontorstädten |
+| Geometrie | Bautrupps in allen Städten 50 % stärker |
+| Sternkunde | Eure Schiffe fahren 10 % schneller |
+
 ## Stecknitzkanal
 
-`[mods] Canal=1` (ab Werk aus). Der Kanal, den Lübeck und Hamburg von 1390 bis 1398 gruben, als großes Werk der
+`[mods] Canal=1`. Der Kanal, den Lübeck und Hamburg von 1390 bis 1398 gruben, als großes Werk der
 Hanse: Schiffe fahren von der Ostsee in die Nordsee, ohne den weiten Weg um Jütland.
 
 <p align="center">
@@ -228,7 +300,8 @@ Hanse: Schiffe fahren von der Ostsee in die Nordsee, ohne den weiten Weg um Jüt
 
 1. **Forschung** - „Wasserbaukunst“ im Reiter Hanse, 5 Stufen. Mit `Canal=0` wird sie nicht gezeigt.
 2. **Auftrag** - ab Stufe 1 bietet Euch die Hanse den Bau an (ein Brief). Der Verlauf ist auf der Seekarte
-   abgesteckt; ein Klick auf eine Baustelle öffnet den Auftrag.
+   abgesteckt; ein Klick auf eine Baustelle öffnet den Auftrag. Die Annahme kostet einmalig 2.500.000 Gold
+   (`[canal] StartCost`).
 3. **Bau** - 180 Arbeitstage. Jeden Arbeitstag holt sich die Baustelle 15 Last Ziegel, 10 Last Holz, 5 Fass
    Eisenwaren und 5 Fass Pech aus Eurem Kontor in Lübeck (insgesamt 2.700 / 1.800 / 900 / 900). Fehlt eine Ware, ruht
    die Arbeit an diesem Tag, und ein Brief sagt es Euch. Die Hanse zahlt die Löhne. Der Kanal wächst auf der Seekarte
@@ -241,10 +314,34 @@ Hanse: Schiffe fahren von der Ostsee in die Nordsee, ohne den weiten Weg um Jüt
 
 ## Entfernen
 
-Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, den Ordner `p3mod` und die
-"karacke"-Dateien unter `images`, `iso\lcr` und `Videos`. Spielstände bleiben ladbar.
+Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, den Ordner `p3mod`, die
+"karacke"-Dateien unter `images`, `iso\lcr` und `Videos` sowie die `_X_`-Dateien mit „Lastadie“ oder „Universitaet“
+im Namen unter `images\module_stadtkarte` (auch in dessen `FogMaps`) und `iso\let`. Spielstände bleiben ladbar.
 
 ## Änderungen
+
+**2026.12.29**
+- Jeder Teil der Mod ist jetzt ab Werk eingeschaltet (28 Schalter waren bisher aus); jeder lässt sich weiterhin
+  abschalten.
+- Neu: TownWorks - Winterhafen, Wasserkunst, Lastadie und Universität als große Werke einer Stadt, die beiden
+  letzten mit eigenen Gebäuden. Die Universität bringt schnellere Forschung, eine Studentenstadt, das Lehrerseminar
+  und sieben Studienaufträge. Siehe [Stadtwerke](#stadtwerke).
+- Neu: PirateGrowth, PirateRaids, PirateLord, PiratePlunder - ungeschlagene Piratenflotten wachsen bis 8 Schiffe,
+  greifen ab 4 Schiffen jede Stadt an, die größten bekommen einen Anführer mit Kopfgeld auf seine Schiffe, und
+  Piraten, die in eine Stadt eindringen, leeren Markt und Stadtkasse.
+- Neu: RivalProgress - die anderen Kaufleute bekommen Forschungsstufen, bestellen und bewaffnen mehr Schiffe und
+  bauen Karacken.
+- Neu: YearlyFair - eine Stadt im Jahr hält den großen Jahrmarkt und verbraucht 14 Tage lang das Doppelte.
+- Neu: SchoolUpkeep - 2.000 Gold je Woche für jede gestiftete Schule.
+- Neu: PrinceBricks - der Abgesandte des Landesfürsten kauft immer Ziegel.
+- Neue Forschungen: Festungsbau (Hafentürme, Belagerungen), Heilkunde (Pest), Brandwache, Seeversicherung und
+  Heuerbüro (5 % weniger Heuer auf Euren Schiffen).
+- Forschung neu ausbalanciert: Geschützguss und Geschützdrill 5 Stufen (25 %), Segelkunde 1,5 % je Stufe (15 %),
+  Zimmerleute 6 % je Stufe (30 %), Stauerei 5 % je Stufe (25 %), Buchhaltung 1 % je Stufe (5 %), Zuwanderung 5 % je
+  Stufe (25 %), Bauhütte 10 % je Stufe (50 %). Stufen über einem neuen Höchstwert werden beim Laden gekappt; ein
+  Schiff, das mehr geladen hat, als es danach fasst, behält den alten Laderaum, bis es entladen ist.
+- Der Bauauftrag des Kanals kostet einmalig 2.500.000 Gold (`[canal] StartCost`).
+- Fehlerbehebung: hinter Karacken-Konvois zog auf der Seekarte ein Schleier her.
 
 **2026.12.28**
 - Neu: der Stecknitzkanal (`Canal`, aus) - Forschung Wasserbaukunst, der Auftrag der Hanse, 180 Arbeitstage mit
