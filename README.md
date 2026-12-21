@@ -10,7 +10,7 @@ Forschung in der Schule, ein fünfter Schiffstyp, der Stecknitzkanal, Stadtwerke
 Piratenflotten, bessere Handelsrouten und viele Fehlerkorrekturen. **Jede Änderung lässt sich abschalten** in
 `p3mod\p3mod.ini`.
 
-Version **2026.12.30**
+Version **2026.12.31**
 
 - Für **Patrizier II Gold** mit Add-On 1.1 (`Patrizier 2.exe` vom 06.01.2003).
 - Wirkt nur im Speicher: exe, Archive und Spielstände werden nie verändert, keine Datei des Spiels überschrieben.
@@ -179,7 +179,9 @@ Städte, Familie und Hanse
 - **TownEvents** - einige Städte zugleich (1 bis 5) durchleben eine Produktionskrise (ihre Betriebe schaffen
   40-60 %) oder eine Blütezeit (140-160 %), 1 bis 12 Monate lang - die Betriebe der Stadt, Eure und die der
   Konkurrenz. Euer Verwalter schreibt, wenn es eine Stadt mit Eurem Kontor trifft; der Informant in der Schänke
-  erzählt von den anderen. Nach der Mod [Real Events](https://github.com/Xapurri/P3---RealEvents) von Xapurri.
+  erzählt von den anderen. Auf der Seekarte trägt so eine Stadt ein rundes Zeichen direkt an ihrem Ring (rot mit Pfeil
+  nach unten: Krise; grün mit Pfeil nach oben: Blüte), und das Fenster eines Betriebs dort zeigt
+  „Produktionskrise (43%)“ statt „Produktion läuft (43%)“. Nach der Mod [Real Events](https://github.com/Xapurri/P3---RealEvents) von Xapurri.
   Braucht `Research=1` und `NoOverflow=1`. `[events]`.
 - **RivalProgress** - die anderen Kaufleute lernen mit: alle zwei Jahre eine Stufe der See- und Gefechtsforschungen,
   mehr Schiffe (Eure Flotte bremst sie nicht mehr), mehr davon bewaffnet und bemannt, später Karacken, und etwas
@@ -324,6 +326,14 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 im Namen unter `images\module_stadtkarte` (auch in dessen `FogMaps`) und `iso\let`. Spielstände bleiben ladbar.
 
 ## Änderungen
+
+**2026.12.31**
+- Neu: eine Stadt in Produktionskrise oder Blütezeit (TownEvents) trägt auf der Seekarte ein rundes Zeichen direkt
+  an ihrem Ring - rot mit Pfeil nach unten für die Krise, grün mit Pfeil nach oben für die Blüte (`MapMark` in
+  `[events]`).
+- Neu: das Fenster eines Betriebs in so einer Stadt nennt den Grund für weniger oder mehr Ertrag:
+  „Produktionskrise (43%)“ oder „Blütezeit (152%)“ statt „Produktion läuft“, mit dem Wert des Ereignisses ab dem
+  ersten Tag (`PanelHint` in `[events]`).
 
 **2026.12.30**
 - Neu: TownEvents - 1 bis 5 Städte zugleich durchleben eine Produktionskrise (ihre Betriebe schaffen 40-60 %) oder
