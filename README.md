@@ -10,7 +10,7 @@ Forschung in der Schule, ein fünfter Schiffstyp, der Stecknitzkanal, Stadtwerke
 Piratenflotten, bessere Handelsrouten und viele Fehlerkorrekturen. **Jede Änderung lässt sich abschalten** in
 `p3mod\p3mod.ini`.
 
-Version **2026.12.31**
+Version **2026.12.32**
 
 - Für **Patrizier II Gold** mit Add-On 1.1 (`Patrizier 2.exe` vom 06.01.2003).
 - Wirkt nur im Speicher: exe, Archive und Spielstände werden nie verändert, keine Datei des Spiels überschrieben.
@@ -157,11 +157,14 @@ Städte, Familie und Hanse
 - **NoRivalTowns** - andere Kaufleute gründen keine Städte mehr.
 - **AldermanEnvoy** - als Eldermann der Hanse verhandelt Ihr am Tor jeder Stadt mit dem Abgesandten des Landesfürsten
   (im Spiel: nur in der Heimatstadt oder als Bürgermeister der Stadt); die Belagerungswarnung sagt, wo er mit Euch verhandelt.
+  Wo Ihr nicht Bürgermeister seid, zeigt „Geschenke“ die Stimmung des Landesfürsten, und Ihr schenkt aus eigener
+  Tasche (der Bürgermeister schenkt aus der Stadtkasse).
 - **TownUpgrade** - der Eldermann-Auftrag „Stadt zu neuem Glanz“ wählt eine Hansefaktorei, sonst ein
   Hansekontor. Nach Eurem Erfolg hebt die Hanse sie eine Stufe (Faktorei zum Kontor, Kontor zur Hansestadt) und baut,
   was ihr an Werft, Gildehaus und Badehaus fehlt.
 - **Canal** - der Stecknitzkanal zwischen Lübeck und der Elbe als großes Werk der Hanse, siehe
-  [Stecknitzkanal](#stecknitzkanal). `[canal]`.
+  [Stecknitzkanal](#stecknitzkanal). Solange er offen ist, stehen Name, Banner und Warenbild von Lübeck auf der
+  Seekarte rechts unterhalb der Stadt, frei von den Schiffen im Kanal (`MoveLabels`). `[canal]`.
 - **BuyRivals** - Betriebe und Häuser eines Konkurrenten bekommen den Hammer über ihrem Fenster: der Konkurrent
   nennt seinen Preis, Ihr kauft oder brecht ab. Preis: `[rivalbuy] Percent` der Baukosten (300). Ihr braucht ein Kontor
   in der Stadt.
@@ -326,6 +329,14 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 im Namen unter `images\module_stadtkarte` (auch in dessen `FogMaps`) und `iso\let`. Spielstände bleiben ladbar.
 
 ## Änderungen
+
+**2026.12.32**
+- Neu: als Eldermann der Hanse (AldermanEnvoy) ist der Knopf „Geschenke“ am Tor einer Stadt, in der Ihr nicht
+  Bürgermeister seid, nicht mehr grau: die Seite zeigt die Stimmung des Landesfürsten, und Ihr schenkt aus eigener
+  Tasche. Die Stadtkasse bleibt unangetastet; als Bürgermeister ist alles wie im Spiel.
+- Neu: solange der Stecknitzkanal offen ist, stehen Name, Schiffsbanner und Warenbild von Lübeck auf der Seekarte
+  rechts unterhalb der Stadt - die Reihe der Schiffe, die durch den Kanal kriechen, hat sie verdeckt (`MoveLabels`
+  in `[canal]`).
 
 **2026.12.31**
 - Neu: eine Stadt in Produktionskrise oder Blütezeit (TownEvents) trägt auf der Seekarte ein rundes Zeichen direkt
