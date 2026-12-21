@@ -22,6 +22,15 @@ OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
 ```
 
+## Real Events (Idee der Stadtereignisse)
+
+Die Stadtereignisse der Mod (`[mods] TownEvents`: Produktionskrise und Blütezeit einer Stadt, das Gerücht des
+Informanten in der Schänke) folgen der Mod [Real Events](https://github.com/Xapurri/P3---RealEvents) von Xapurri,
+veröffentlicht unter der Apache License 2.0: ihre Idee, ihre Werte (1 bis 5 Städte, 40-60 % und 140-160 %, 1 bis 12
+Monate, eine Prüfung alle 30 bis 90 Tage) und die Stelle im Spiel, an der der Text des Informanten übergeben wird,
+wie ihre Notizen sie beschreiben. Keine Datei von Real Events liegt bei; der Code hier ist auf den eigenen
+Produktions-Eingriffen der Mod neu geschrieben.
+
 ## Patrizier II
 
 Patrizier II / Patrician III ist ein Spiel von Ascaron Entertainment. Dies ist eine inoffizielle Fan-Mod und

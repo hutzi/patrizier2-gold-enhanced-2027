@@ -10,7 +10,7 @@ Forschung in der Schule, ein fünfter Schiffstyp, der Stecknitzkanal, Stadtwerke
 Piratenflotten, bessere Handelsrouten und viele Fehlerkorrekturen. **Jede Änderung lässt sich abschalten** in
 `p3mod\p3mod.ini`.
 
-Version **2026.12.29**
+Version **2026.12.30**
 
 - Für **Patrizier II Gold** mit Add-On 1.1 (`Patrizier 2.exe` vom 06.01.2003).
 - Wirkt nur im Speicher: exe, Archive und Spielstände werden nie verändert, keine Datei des Spiels überschrieben.
@@ -176,6 +176,11 @@ Städte, Familie und Hanse
   die Universität, siehe [Stadtwerke](#stadtwerke). `[works]`.
 - **YearlyFair** - einmal im Jahr hält eine Stadt der Hanse den großen Jahrmarkt, jedes Jahr eine andere: 14 Tage
   lang verbraucht sie doppelt so viel von jeder Ware. Ein Brief kommt 30 Tage vorher. `[fair]`.
+- **TownEvents** - einige Städte zugleich (1 bis 5) durchleben eine Produktionskrise (ihre Betriebe schaffen
+  40-60 %) oder eine Blütezeit (140-160 %), 1 bis 12 Monate lang - die Betriebe der Stadt, Eure und die der
+  Konkurrenz. Euer Verwalter schreibt, wenn es eine Stadt mit Eurem Kontor trifft; der Informant in der Schänke
+  erzählt von den anderen. Nach der Mod [Real Events](https://github.com/Xapurri/P3---RealEvents) von Xapurri.
+  Braucht `Research=1` und `NoOverflow=1`. `[events]`.
 - **RivalProgress** - die anderen Kaufleute lernen mit: alle zwei Jahre eine Stufe der See- und Gefechtsforschungen,
   mehr Schiffe (Eure Flotte bremst sie nicht mehr), mehr davon bewaffnet und bemannt, später Karacken, und etwas
   Gold für den, der dauerhaft klamm ist. `[rivals]`.
@@ -319,6 +324,12 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 im Namen unter `images\module_stadtkarte` (auch in dessen `FogMaps`) und `iso\let`. Spielstände bleiben ladbar.
 
 ## Änderungen
+
+**2026.12.30**
+- Neu: TownEvents - 1 bis 5 Städte zugleich durchleben eine Produktionskrise (ihre Betriebe schaffen 40-60 %) oder
+  eine Blütezeit (140-160 %), 1 bis 12 Monate lang. Euer Verwalter schreibt, wenn es eine Stadt mit Eurem Kontor
+  trifft, der Informant in der Schänke erzählt von den anderen; `[events]` stellt die Werte ein. Nach der Mod
+  [Real Events](https://github.com/Xapurri/P3---RealEvents) von Xapurri - vielen Dank!
 
 **2026.12.29**
 - Jeder Teil der Mod ist jetzt ab Werk eingeschaltet (28 Schalter waren bisher aus); jeder lässt sich weiterhin
@@ -553,6 +564,8 @@ im Namen unter `images\module_stadtkarte` (auch in dessen `FogMaps`) und `iso\le
 
 - [DDrawCompat](https://github.com/narzoul/DDrawCompat) von narzoul (0BSD) - unverändert als `ddraw.dll` dabei.
 - Die Ursachen der behobenen Originalfehler hat die [P3Modding](https://github.com/P3Modding)-Gemeinschaft gefunden.
+- Die Stadtereignisse (Produktionskrise und Blütezeit, das Gerücht des Informanten) sind die Idee der Mod
+  [Real Events](https://github.com/Xapurri/P3---RealEvents) von Xapurri (Apache-2.0), hier für beide Spiele neu gebaut.
 - Patrizier II / Patrician III ist ein Spiel von Ascaron Entertainment. Dies ist eine inoffizielle Fan-Mod; sie
   enthält keine Dateien des Originalspiels.
 
