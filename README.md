@@ -10,7 +10,7 @@ Forschung in der Schule, ein fünfter Schiffstyp, der Stecknitzkanal, Stadtwerke
 Piratenflotten, bessere Handelsrouten und viele Fehlerkorrekturen. **Jede Änderung lässt sich abschalten** in
 `p3mod\p3mod.ini`.
 
-Version **2026.12.34**
+Version **2026.12.35**
 
 - Für **Patrizier II Gold** mit Add-On 1.1 (`Patrizier 2.exe` vom 06.01.2003).
 - Wirkt nur im Speicher: exe, Archive und Spielstände werden nie verändert, keine Datei des Spiels überschrieben.
@@ -189,8 +189,8 @@ Städte, Familie und Hanse
   nach unten: Krise; grün mit Pfeil nach oben: Blüte), und das Fenster eines Betriebs dort zeigt
   „Produktionskrise (43%)“ statt „Produktion läuft (43%)“. Nach der Mod [Real Events](https://github.com/Xapurri/P3---RealEvents) von Xapurri.
   Braucht `Research=1` und `NoOverflow=1`. `[events]`.
-- **Language** - Sprachwechsel im Hauptmenü (Dänisch, Deutsch, Estnisch, Finnisch, Lettisch, Litauisch,
-  Norwegisch, Russisch, Schwedisch) nach [patrician-mods](https://github.com/bmx666/patrician-mods) von Maksim
+- **Language** - Sprachwechsel im Hauptmenü (Dänisch, Deutsch, Estnisch, Finnisch, Italienisch, Lettisch,
+  Litauisch, Norwegisch, Russisch, Schwedisch) nach [patrician-mods](https://github.com/bmx666/patrician-mods) von Maksim
   Paimushkin. Bisher nur im Steam-Spiel (Patrician III, siehe das englische Repository); im deutschen Patrizier II
   Gold bleibt der Schalter noch ohne Wirkung, und dieser Download enthält keine Sprachpakete. `[language]`.
 - **RivalProgress** - die anderen Kaufleute lernen mit: alle zwei Jahre eine Stufe der See- und Gefechtsforschungen,
@@ -336,6 +336,10 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 im Namen unter `images\module_stadtkarte` (auch in dessen `FogMaps`) und `iso\let`. Spielstände bleiben ladbar.
 
 ## Änderungen
+
+**2026.12.35**
+- Neu im Steam-Spiel (Patrician III): Italienisch als weitere Sprache. Im deutschen Patrizier II Gold ändert sich
+  nichts.
 
 **2026.12.34**
 - Neu im Steam-Spiel (Patrician III): Sprachwechsel im Hauptmenü (Language) nach
