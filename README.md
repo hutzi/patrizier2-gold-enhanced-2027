@@ -10,7 +10,7 @@ Forschung in der Schule, ein fünfter Schiffstyp, der Stecknitzkanal, Stadtwerke
 Piratenflotten, bessere Handelsrouten und viele Fehlerkorrekturen. **Jede Änderung lässt sich abschalten** in
 `p3mod\p3mod.ini`.
 
-Version **2026.12.36**
+Version **2026.12.37**
 
 - Für **Patrizier II Gold** mit Add-On 1.1 (`Patrizier 2.exe` vom 06.01.2003).
 - Wirkt nur im Speicher: exe, Archive und Spielstände werden nie verändert, keine Datei des Spiels überschrieben.
@@ -339,6 +339,12 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 im Namen unter `images\module_stadtkarte` (auch in dessen `FogMaps`) und `iso\let`. Spielstände bleiben ladbar.
 
 ## Änderungen
+
+**2026.12.37**
+- Fehlerbehebung: mit offenem Kanal fuhren Schiffe, die von Lübeck oder Hamburg ablegten, die ganze Reise mit etwa
+  1 Knoten (dem Kanal-Anteil ihrer Geschwindigkeit): beide Häfen liegen an den Enden des Kanals, und das Spiel
+  rechnet die Geschwindigkeit einer Reise im Hafen aus. Schiffe in einer Stadt oder nahe ihrem Hafen bremst der Kanal
+  nicht mehr.
 
 **2026.12.36**
 - Neu: Feuerkraft ablesbar (FirePower). Über fünf roten Kugeln zeigt die Schiffsanzeige goldene, jede fünf rote wert,
