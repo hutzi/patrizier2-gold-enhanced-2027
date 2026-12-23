@@ -10,7 +10,7 @@ Forschung in der Schule, ein fünfter Schiffstyp, der Stecknitzkanal, Stadtwerke
 Piratenflotten, bessere Handelsrouten und viele Fehlerkorrekturen. **Jede Änderung lässt sich abschalten** in
 `p3mod\p3mod.ini`.
 
-Version **2026.12.35**
+Version **2026.12.36**
 
 - Für **Patrizier II Gold** mit Add-On 1.1 (`Patrizier 2.exe` vom 06.01.2003).
 - Wirkt nur im Speicher: exe, Archive und Spielstände werden nie verändert, keine Datei des Spiels überschrieben.
@@ -141,6 +141,9 @@ Handelsrouten
   `[routes] Apply=1` werden Lade- und feste Entlademengen täglich neu gesetzt. Schiffsnamen nehmen nur Buchstaben, Ziffern,
   Leerzeichen, `-` und `+` an.
 - **TripTime** - die Routenseite zeigt die Dauer einer Rundreise ("Route: 6,5 Tage").
+- **FirePower** - über fünf roten Kugeln zeigt die Schiffsanzeige goldene (eine goldene = fünf rote, fünf goldene
+  etwa 11.000) und schreibt die Feuerkraft des Konvois darunter; die Konvoiliste zeigt die Feuerkraft jedes Eurer
+  Schiffe neben seiner Flagge (0 = unbewaffnet).
 
 Städte, Familie und Hanse
 - **FeedThePoor** - eine großzügige Armenspeisung wirkt 30 Tage. `[church]`.
@@ -332,10 +335,17 @@ Hanse: Schiffe fahren von der Ostsee in die Nordsee, ohne den weiten Weg um Jüt
 ## Entfernen
 
 Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, den Ordner `p3mod`, die
-"karacke"-Dateien unter `images`, `iso\lcr` und `Videos` sowie die `_X_`-Dateien mit „Lastadie“ oder „Universitaet“
+"karacke"-Dateien unter `images`, `iso\lcr` und `Videos`, `images\frames_listen\p3mod_kugel_gold.tga` sowie die `_X_`-Dateien mit „Lastadie“ oder „Universitaet“
 im Namen unter `images\module_stadtkarte` (auch in dessen `FogMaps`) und `iso\let`. Spielstände bleiben ladbar.
 
 ## Änderungen
+
+**2026.12.36**
+- Neu: Feuerkraft ablesbar (FirePower). Über fünf roten Kugeln zeigt die Schiffsanzeige goldene, jede fünf rote wert,
+  und die Feuerkraft des Konvois als Zahl; die Konvoiliste zeigt die Feuerkraft jedes Eurer Schiffe (0 = unbewaffnet).
+- Fehlerbehebung: die Werft nannte für die Reparatur von Schiffen eines Konvois 0 Tage, und die schnellere Reparatur
+  durch die Forschung Zimmerleute und die Lastadie traf die falschen Schiffe (Konvois wurden mit falscher Satzgröße
+  gelesen).
 
 **2026.12.35**
 - Neu im Steam-Spiel (Patrician III): Italienisch als weitere Sprache. Im deutschen Patrizier II Gold ändert sich
