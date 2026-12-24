@@ -10,7 +10,7 @@ Forschung in der Schule, ein fünfter Schiffstyp, der Stecknitzkanal, Stadtwerke
 Piratenflotten, bessere Handelsrouten und viele Fehlerkorrekturen. **Jede Änderung lässt sich abschalten** in
 `p3mod\p3mod.ini`.
 
-Version **2026.12.37**
+Version **2026.12.38**
 
 - Für **Patrizier II Gold** mit Add-On 1.1 (`Patrizier 2.exe` vom 06.01.2003).
 - Wirkt nur im Speicher: exe, Archive und Spielstände werden nie verändert, keine Datei des Spiels überschrieben.
@@ -229,6 +229,7 @@ Fehler des Originalspiels
 - **FixArtillery** - jeder Waffenplatz kann getroffen werden, und auf der richtigen Seite.
 - **FixSiegeBeggars** - eine abgewehrte Belagerung hebt die Zufriedenheit der Bettler nicht mehr dauerhaft.
 - **FixRouteFiles** - ungepackte Routendateien lassen sich wieder laden.
+- **FixBuildTime** - die restliche Bauzeit in einer Stadt stimmt auch, wenn für eine Baustelle nur ein Teil eines Bautrupps übrig ist.
 - **FixPatrolLetter** - kein Absturz der Briefliste mehr nach dem Patrouillen-Auftrag.
 - **FixBathHouse** - Bestechungen im Badehaus wirken wie gedacht.
 - **FixMarketHall** - die Markthalle zeigt die Produktion einer Woche, nicht eines Tages.
@@ -248,7 +249,8 @@ Immer an (ohne Schalter):
 
 Klickt eine Schule an, die Ihr gestiftet habt: 30 Forschungen in vier Gruppen (31 mit dem Kanal), eine zur Zeit, mehr Schulen =
 schneller. Esc oder X schließt das Fenster. Mit `[mods] Research=1` müssen Karacken, Städte über 26, schnellere
-Waffenschmiede und Importe erst erforscht werden.
+Waffenschmiede und Importe erst erforscht werden. Stufen, Prozent je Stufe, Gold und Tage jeder Forschung lassen sich
+in `[research]` einstellen; Texte und Beschreibungen des Fensters zeigen die dort eingestellten Werte.
 
 | Gruppe | Forschungen |
 |---|---|
@@ -339,6 +341,16 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 im Namen unter `images\module_stadtkarte` (auch in dessen `FogMaps`) und `iso\let`. Spielstände bleiben ladbar.
 
 ## Änderungen
+
+**2026.12.38**
+- Neu: jede Forschung lässt sich in `p3mod.ini` einstellen (`[research]`): ihre Stufen (bis 10), die Prozent je
+  Stufe, Gold und Tage jeder Stufe, dazu die Fass der Lagerhaltung, die Städte des Hansetags und das Tempo der
+  Waffenschmiede. Die mitgelieferten Werte sind die bisherigen; das Fenster zeigt die eingestellten Werte.
+- Fehlerbehebung (FixBuildTime): zwei zugleich begonnene Gebäude konnten sehr verschiedene Restzeiten zeigen (z.B. 24
+  und 9 Tage) - das Originalspiel rechnete die Zeit einer Baustelle nur mit den übrigen Leuten eines Bautrupps. Die
+  angezeigten Tage folgen jetzt der wirklichen Tagesarbeit der Bautrupps.
+- Fehlerbehebung: auf einer Lastadie, die zwei Schiffe baut, hieß eine Karacke auf dem zweiten Helgen im Werftfenster
+  „Holk“.
 
 **2026.12.37**
 - Fehlerbehebung: mit offenem Kanal fuhren Schiffe, die von Lübeck oder Hamburg ablegten, die ganze Reise mit etwa
