@@ -10,7 +10,7 @@ Forschung in der Schule, ein fünfter Schiffstyp, der Stecknitzkanal, Stadtwerke
 Piratenflotten, bessere Handelsrouten und viele Fehlerkorrekturen. **Jede Änderung lässt sich abschalten** in
 `p3mod\p3mod.ini`.
 
-Version **2026.12.38**
+Version **2026.12.39**
 
 - Für **Patrizier II Gold** mit Add-On 1.1 (`Patrizier 2.exe` vom 06.01.2003).
 - Wirkt nur im Speicher: exe, Archive und Spielstände werden nie verändert, keine Datei des Spiels überschrieben.
@@ -341,6 +341,16 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 im Namen unter `images\module_stadtkarte` (auch in dessen `FogMaps`) und `iso\let`. Spielstände bleiben ladbar.
 
 ## Änderungen
+
+**2026.12.39**
+- Neu: der Mauszeiger über dem Zeichen eines Stadtereignisses auf der Seekarte zeigt ein kleines Kästchen: die Stadt,
+  Krise oder Blütezeit, etwa wie viel die Betriebe bringen und wie viele Tage noch (`MapTip` in `[events]`).
+- Fehlerbehebung: das Zeichen eines Stadtereignisses fehlte nach dem Scrollen der Seekarte manchmal, bis die Maus
+  darüberfuhr; Zeichen am Kartenrand werden jetzt teilweise gezeichnet.
+- Fehlerbehebung: Forschung startet erst mit einer fertigen Schule; eine Schule im Bau forscht nicht und kostet keinen
+  Unterhalt. Ein Klick auf Eure Schule im Bau zeigt ihre verbleibende Bauzeit.
+- Fehlerbehebung: in einem neuen Spiel (oder einem Spielstand ganz ohne Handelsroute) blieben Kontore, Betriebe und
+  Lager der Übersicht leer, und ihre Routenliste behielt eine Route des zuvor gespielten Spielstands.
 
 **2026.12.38**
 - Neu: jede Forschung lässt sich in `p3mod.ini` einstellen (`[research]`): ihre Stufen (bis 10), die Prozent je
