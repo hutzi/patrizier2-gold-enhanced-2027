@@ -10,7 +10,7 @@ Forschung in der Schule, ein fünfter Schiffstyp, der Stecknitzkanal, Stadtwerke
 Piratenflotten, bessere Handelsrouten und viele Fehlerkorrekturen. **Jede Änderung lässt sich abschalten** in
 `p3mod\p3mod.ini`.
 
-Version **2026.12.40**
+Version **2026.12.41**
 
 - Für **Patrizier II Gold** mit Add-On 1.1 (`Patrizier 2.exe` vom 06.01.2003).
 - Wirkt nur im Speicher: exe, Archive und Spielstände werden nie verändert, keine Datei des Spiels überschrieben.
@@ -343,6 +343,15 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 im Namen unter `images\module_stadtkarte` (auch in dessen `FogMaps`) und `iso\let`. Spielstände bleiben ladbar.
 
 ## Änderungen
+
+**2026.12.41**
+- Fehlerbehebung: direkt nach dem Laden eines Spielstands war der Kanal kurz zu, und Schiffe, die da einen Weg
+  bekamen, fuhren außen herum; er ist jetzt ab Beginn des Ladens offen, wenn er im Spielstand gebaut ist.
+- Fehlerbehebung: die gemessenen Rundreisen der verwalteten Routen bleiben mit jedem Spielstand erhalten, nach dem
+  Laden desselben Spielstands steht nicht mehr überall „Rundreise ungemessen“, bis jede Route eine Runde gefahren ist.
+- Fehlerbehebung: mit der Forschung Seemannschaft konnte ein Schiff mit der gesenkten Mindestbesatzung auf der
+  Seekarte nicht auslaufen („Besatzung zu klein“); auch die erste Besatzung eines neuen Schiffs nutzt den gesenkten Wert.
+- Fehlerbehebung: Piraten, die vor Lübeck oder Hamburg warteten, galten als schon im Kanal und fuhren hindurch.
 
 **2026.12.40**
 - Fehlerbehebung: seit 2026.12.39 konnte die Seekarte nach dem Scrollen Spuren von Schiffen und Zeichen hinterlassen,
