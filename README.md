@@ -239,10 +239,11 @@ Fehler des Originalspiels
 - **FixFishCost** - die Kosten eines Walfang-Fischers werden nach dem Wert auf Fisch und Tran verteilt (Spiel: 60 / 40).
 
 Immer an (ohne Schalter):
-- Zahlen, die nicht passten: das Schiffsfeld zeigt Ladung ab 10.000 als „11k“ und den Namen eines Konvois ohne
-  „Konvoi“ davor; das Handelsfenster zeigt Bestände ab 100.000 als „677k“; das Betriebsfenster zeigt Arbeiter ab
-  1.000 als „4110 (max.)“ oder „4110/4890“ und Mengen ab 10.000 als „37.6k“; die Prozentzahlen der Wohnhäuser einer Stadt
-  laufen nicht mehr in ihre Beschriftung.
+- Zahlen, die nicht passten, werden gekürzt: das Schiffsfeld zeigt Ladung ab 10.000 in Tausend (10.000 als „10k“)
+  und den Namen eines Konvois ohne „Konvoi“ davor; das Handelsfenster zeigt Bestände ab 100.000 in Tausend (100.000 als
+  „100k“); im Betriebsfenster stehen bei 1.000 Arbeitsplätzen oder mehr die Arbeiter als „1000 (max.)“, wenn alle
+  Plätze besetzt sind, sonst als „900/1000“, Mengen ab 1.000 ohne Nachkommastelle („1000“) und ab 10.000 in Tausend
+  (10.000 als „10.0k“); die Prozentzahlen der Wohnhäuser einer Stadt laufen nicht mehr in ihre Beschriftung.
 - Die Expeditionskarte behält nach einem Klick nicht mehr die alte Markierung und die Spur des Mauszeigers.
 - Ein mit dem Kästchen von Messages abgeschaltetes Ereignisbild lässt den Bildschirm nicht mehr verpixelt zurück; im
   Fenstermodus wird nach einem Video der ganze Bildschirm neu gezeichnet.
