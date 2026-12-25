@@ -10,7 +10,7 @@ Forschung in der Schule, ein fünfter Schiffstyp, der Stecknitzkanal, Stadtwerke
 Piratenflotten, bessere Handelsrouten und viele Fehlerkorrekturen. **Jede Änderung lässt sich abschalten** in
 `p3mod\p3mod.ini`.
 
-Version **2026.12.39**
+Version **2026.12.40**
 
 - Für **Patrizier II Gold** mit Add-On 1.1 (`Patrizier 2.exe` vom 06.01.2003).
 - Wirkt nur im Speicher: exe, Archive und Spielstände werden nie verändert, keine Datei des Spiels überschrieben.
@@ -230,6 +230,8 @@ Fehler des Originalspiels
 - **FixSiegeBeggars** - eine abgewehrte Belagerung hebt die Zufriedenheit der Bettler nicht mehr dauerhaft.
 - **FixRouteFiles** - ungepackte Routendateien lassen sich wieder laden.
 - **FixBuildTime** - die restliche Bauzeit in einer Stadt stimmt auch, wenn für eine Baustelle nur ein Teil eines Bautrupps übrig ist.
+- **FixWallTowers** - während eine Stadt ihre neue Mauer baut, zählen die Tortürme der alten Mauer nicht mehr gegen die sechs Türme,
+  so lassen sich alle Türme der neuen Mauer gleich bauen. Bis die neue Mauer fertig ist, schießen nur die Türme der alten.
 - **FixPatrolLetter** - kein Absturz der Briefliste mehr nach dem Patrouillen-Auftrag.
 - **FixBathHouse** - Bestechungen im Badehaus wirken wie gedacht.
 - **FixMarketHall** - die Markthalle zeigt die Produktion einer Woche, nicht eines Tages.
@@ -341,6 +343,13 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 im Namen unter `images\module_stadtkarte` (auch in dessen `FogMaps`) und `iso\let`. Spielstände bleiben ladbar.
 
 ## Änderungen
+
+**2026.12.40**
+- Fehlerbehebung: seit 2026.12.39 konnte die Seekarte nach dem Scrollen Spuren von Schiffen und Zeichen hinterlassen,
+  verschwommene Blöcke zeigen oder einen falschen Streifen nachladen; die Zeichen der Stadtereignisse und ihr Kästchen
+  lassen die Karte jetzt nur dort neu zeichnen, wo sie sich geändert haben, wie das Spiel es für seine eigenen tut.
+- Fehlerbehebung (FixWallTowers): während eine neue Stadtmauer gebaut wurde, zählten die Tortürme der alten Mauer
+  gegen die sechs Türme, der Rest ließ sich erst nach dem Abriss der alten Mauer bauen.
 
 **2026.12.39**
 - Neu: der Mauszeiger über dem Zeichen eines Stadtereignisses auf der Seekarte zeigt ein kleines Kästchen: die Stadt,
