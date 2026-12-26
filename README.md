@@ -10,7 +10,7 @@ Forschung in der Schule, ein fünfter Schiffstyp, der Stecknitzkanal, Stadtwerke
 Piratenflotten, bessere Handelsrouten und viele Fehlerkorrekturen. **Jede Änderung lässt sich abschalten** in
 `p3mod\p3mod.ini`.
 
-Version **2026.12.41**
+Version **2026.12.42**
 
 - Für **Patrizier II Gold** mit Add-On 1.1 (`Patrizier 2.exe` vom 06.01.2003).
 - Wirkt nur im Speicher: exe, Archive und Spielstände werden nie verändert, keine Datei des Spiels überschrieben.
@@ -125,7 +125,8 @@ Schiffe und See
 - **Captains** - in jeder Kneipe wartet ein Kapitän auf Euch.
 - **SeaMap** - alle fremden Schiffe in Sichtweite werden gezeigt; Rechtsklick greift an.
 - **HarbourShips** - Stadtbanner zählen bis 99 Schiffe (vorher 9).
-- **Weapons** - Waffenschmiede arbeiten dreimal so schnell. `[weapons] Speed`.
+- **Weapons** - Waffenschmiede arbeiten dreimal so schnell: Schiffswaffen, Entermesser und die Handwaffen der
+  Stadtwache (Schwerter, Bögen, Armbrüste, Musketen). `[weapons] Speed`.
 - **WeaponPlaces** - andere Waffenplätze je Schiffstyp und Ausbaustufe, `[battle]`. Das Führungsschiff eines
   Konvois braucht dann Feuerkraft 40 statt 67 (`ConvoyPower`).
 - **WeaponDamage** - Waffen richten 150 % Schaden an. `[battle] DamagePercent`.
@@ -184,13 +185,17 @@ Städte, Familie und Hanse
 - **YearlyFair** - einmal im Jahr hält eine Stadt der Hanse den großen Jahrmarkt, jedes Jahr eine andere: 14 Tage
   lang verbraucht sie doppelt so viel von jeder Ware (die Bürger mit ihren Gästen; die Betriebe verbrauchen wie
   immer). Ein Brief kommt 30 Tage vorher. Solange der Jahrmarkt läuft, zählt der „Wochenverbrauch“ der Markthalle
-  die Gäste in der Spalte der Bürger mit und sagt das im Titel. `[fair]`.
+  die Gäste in der Spalte der Bürger mit und sagt das im Titel. Die Seekarte zeigt an der Stadt des Jahrmarkts ein
+  Zeichen (blau, ein Zelt): blass ab dem Brief, voll, solange er läuft; der Mauszeiger darüber sagt, wann er beginnt
+  oder wie viele Tage er noch läuft (`MapMark`). `[fair]`.
 - **TownEvents** - einige Städte zugleich (1 bis 5) durchleben eine Produktionskrise (ihre Betriebe schaffen
   40-60 %) oder eine Blütezeit (140-160 %), 1 bis 12 Monate lang - die Betriebe der Stadt, Eure und die der
   Konkurrenz. Euer Verwalter schreibt, wenn es eine Stadt mit Eurem Kontor trifft; der Informant in der Schänke
   erzählt von den anderen. Auf der Seekarte trägt so eine Stadt ein rundes Zeichen direkt an ihrem Ring (rot mit Pfeil
   nach unten: Krise; grün mit Pfeil nach oben: Blüte), und das Fenster eines Betriebs dort zeigt
-  „Produktionskrise (43%)“ statt „Produktion läuft (43%)“. Nach der Mod [Real Events](https://github.com/Xapurri/P3---RealEvents) von Xapurri.
+  „Produktionskrise (43%)“ statt „Produktion läuft (43%)“. Die Stadt wird gleichmäßig unter den freien Städten
+  ausgelost, und nach ihrem Ereignis hat eine Stadt ein Jahr Ruhe (`RestDays`). Eine gut versorgte, glückliche Stadt
+  bekommt meist Blütezeiten (20 % Krisen), eine verärgerte meist Krisen (80 %) (`Mood`). Nach der Mod [Real Events](https://github.com/Xapurri/P3---RealEvents) von Xapurri.
   Braucht `Research=1` und `NoOverflow=1`. `[events]`.
 - **Language** - Sprachwechsel im Hauptmenü (Dänisch, Deutsch, Estnisch, Finnisch, Italienisch, Lettisch,
   Litauisch, Norwegisch, Russisch, Schwedisch) nach [patrician-mods](https://github.com/bmx666/patrician-mods) von Maksim
@@ -344,6 +349,16 @@ Löscht `version.dll`, `ddraw.dll`, `DDrawCompat.ini`, `Patrizier starten.cmd`, 
 im Namen unter `images\module_stadtkarte` (auch in dessen `FogMaps`) und `iso\let`. Spielstände bleiben ladbar.
 
 ## Änderungen
+
+**2026.12.42**
+- Die Stadt des Jahrmarkts bekommt auf der Seekarte ein blaues Zeichen mit Zelt (blass, solange er angekündigt ist,
+  voll, solange er läuft), mit einem Kästchen, wann er beginnt oder wie viele Tage er noch läuft (`[fair] MapMark`).
+- Stadtereignisse losen ihre Stadt gleichmäßig unter den freien Städten aus, und eine Stadt hat nach ihrem Ereignis
+  ein Jahr Ruhe (`[events] RestDays`); bisher kam eine Stadt hinter einer Reihe von Städten mit Ereignis viel öfter dran.
+- Krise oder Blüte richtet sich nach der Zufriedenheit der Stadt: 20 % Krisen in einer sehr glücklichen Stadt,
+  60 % in einer sehr zufriedenen, 80 % in einer verärgerten (`[events] Mood`).
+- Die Forschung Waffenschmiede (oder `[weapons] Speed`) beschleunigt auch die Handwaffen (Schwerter, Bögen,
+  Armbrüste, Musketen).
 
 **2026.12.41**
 - Fehlerbehebung: direkt nach dem Laden eines Spielstands war der Kanal kurz zu, und Schiffe, die da einen Weg
